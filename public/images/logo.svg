@@ -1,0 +1,17 @@
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 260 260">
+      <defs>
+        <linearGradient id="linearGradient4699" y2="371.13" gradientUnits="userSpaceOnUse" x2="-334.24" gradientTransform="matrix(3.5453 .83786 -.83786 3.5453 1602.4 -777.05)" y1="371.13" x1="-360.74">
+          <stop stop-color="#2d70ff" offset="0"/>
+          <stop stop-color="#2f4f93" offset="1"/>
+        </linearGradient>
+        <linearGradient id="linearGradient4708" y2="344.13" gradientUnits="userSpaceOnUse" x2="-302.99" gradientTransform="matrix(3.5453 .83786 -.83786 3.5453 1602.4 -777.05)" y1="344.13" x1="-344.84">
+          <stop stop-color="#84bbff" offset="0"/>
+          <stop stop-color="#4899fd" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g transform="translate(0,-37)">
+        <path d="m81.565 291.65c-19.554 7.3529-60.783 11.009-71.379-15.649s11.106-47.379 31.754-60.568 46.675-11.468 58.595-11.677c11.81 36.651 13.8 63.317-18.97 87.894z" fill="url(#linearGradient4699)"/>
+        <path d="m81.565 291.65c69.905-47.44 155.28-39.35 165.68-139.45 10.41-100.09-70.76-166.28-132.31-63.804-61.56 102.47 34.58 162.53-33.365 203.25z" fill="url(#linearGradient4708)"/>
+        <path d="m86.093 203.9c2.5937-0.0881 9.498-0.37583 12.366-0.11592 16.422 49.894 10.761 71.922-16.894 87.874 40.9-35.305 12.048-70.284 4.5279-87.758z" fill="#2766bb"/>
+      </g>
+    </svg>
