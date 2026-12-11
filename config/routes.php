@@ -6,5 +6,4 @@ use Symfony\Component\Routing\Loader\Configurator\RoutingConfigurator;
 
 return static function (RoutingConfigurator $routes): void {
     $routes->import('routing.controllers');
-    // $routes->import('security.route_loader', 'service');
 };

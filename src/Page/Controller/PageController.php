@@ -10,17 +10,19 @@ use Symfony\Component\Routing\Attribute\Route;
 
 class PageController extends AbstractController
 {
-    #[Route('/')]
-    public function indexNoLocale(): Response
+    #[Route('/', name: 'page_index')]
+    public function index(): Response
     {
-         return $this->redirectToRoute('page_index', ['_locale' => 'en']);
+        return $this->render('page/index.html.twig');
     }
 
-    #[Route('/{_locale<%app.supported_locales%>}', name: 'page_index')]
-    public function index(string $_locale): Response
+    #[Route([
+        'en' => 'about',
+        'es' => 'sobre-nosotros',
+        'gl' => 'acerca-de-nos',
+    ], name: 'page_about')]
+    public function about(): Response
     {
-        return $this->render('page/index.html.twig', [
-            '_locale' => $_locale,
-        ]);
+        return $this->render('page/about.html.twig');
     }
 }

@@ -3,12 +3,12 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{% block title %}Bolboreta{% endblock %}</title>
+        <title>{% block title %}{% endblock %}Bolboreta</title>
 
         <meta name="robots" content="index,follow">
-        <meta name="language" content="<?= $lang ?? 'en'; ?>">
-        <meta name="description" content="<?= $meta_description; ?>">
-        <meta name="keywords" content="app, design, web, development, graphic">
+        <meta name="language" content="{{ app.request.locale }}">
+        <meta name="description" content="">
+        <meta name="keywords" content="">
         <meta name="msapplication-TileColor" content="#2b5797">
         <meta name="theme-color" content="#2b5797">
 
@@ -33,7 +33,7 @@
     </head>
     <body>
         <section id="navigation">
-          <a href="{{ path('page_index', {'_locale': _locale}) }}" class="front">
+          <a href="{{ path('page_index') }}" class="front">
             <img src="/images/logo.svg">
           </a>
 
@@ -44,16 +44,17 @@
           </div>
 
           <nav class="menu">
-            <a href="/en/webs" class="link">Webs</a>
-            <a href="/en/graphics" class="link">Graphics</a>
-            <a href="/en/apps" class="link">Apps</a>
+            <a href="{{ path('page_about') }}" class="link highlight">Let's talk</a>
+            <a href="{{ path('page_about') }}" class="link">About</a>
+            <a href="{{ path('page_index') }}" class="link">Webs</a>
+            <a href="{{ path('page_index') }}" class="link">Apps</a>
 
             <div class="lang">
-              <div class="link" class="active">{{ _locale }}</div>
+              <div class="link" class="active">{{ app.request.locale }}</div>
               <div class="alt">
                 {% for locale in ['en', 'es', 'gl'] %}
-                    {% if locale != _locale %}
-                    <a href="{{ path('page_index', {'_locale': locale}) }}" class="link">{{ locale }}</a>
+                    {% if locale != app.request.locale %}
+                    <a href="{{ path('page_index') }}" class="link">{{ locale }}</a>
                     {% endif %}
                 {% endfor %}
               </div>
@@ -61,6 +62,50 @@
           </nav>
         </section>
         {% block body %}{% endblock %}
+
+        <footer id="footer">
+          <div class="menus">
+            <nav role="navigation">
+              <h3>Privacy</h3>
+              <ul role="menu">
+                <li><a href="/en/cookies" role="menuitem">Cookies</a></li>
+                <li><a href="/en/license" role="menuitem">License</a></li>
+                <li><a href="/en/privacy-policy" role="menuitem">Privacy Policy</a></li>
+                <li><a href="/en/terms-and-conditions" role="menuitem">Terms & Conditions</a></li>
+              </ul>
+            </nav>
+            <nav role="navigation">
+              <h3>Services</h3>
+              <ul role="menu">
+                <li><a href="/en/apps" role="menuitem">App Design</a></li>
+                <li><a href="/en/graphics" role="menuitem">Graphic Design</a></li>
+                <li><a href="/en/marketing" role="menuitem">Marketing</a></li>
+                <li><a href="/en/seo" role="menuitem">SEO</a></li>
+                <li><a href="/en/webs" role="menuitem">Web Design</a></li>
+              </ul>
+            </nav>
+            <nav role="navigation">
+              <h3>Get to Know Us</h3>
+              <ul role="menu">
+                <li><a href="/en/articles" role="menuitem">Articles</a></li>
+                <li><a href="/en/contact" role="menuitem">Contact</a></li>
+                <li><a href="/en/history" role="menuitem">History</a></li>
+                <li><a href="/en/technologies" role="menuitem">Technologies</a></li>
+                <li><a href="/en/values" role="menuitem">Values</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="info">
+            <a href="{{ path('page_index') }}" class="logo">
+              <img src="/images/logo.svg">
+            </a>
+            <a href="mailto:hello@bolboreta.org">hello@bolboreta.org</a>
+          </div>
+          <div class="copy">Design, develop and published under <abbr title="Bolboreta Public License">BPL</abbr> license. . <?= date('Y'); ?> Bolboreta.
+          </div>
+        </footer>
+
+
         {% if app.environment == 'dev' %}
             <script type="module" src="http://localhost:5173/@vite/client"></script>
             <script type="module">

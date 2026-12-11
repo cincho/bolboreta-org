@@ -786,6 +786,11 @@ button {
   #navigation .menu .link {
     float: left;
   }
+  #navigation .menu .link.highlight {
+    background-color: #125791;
+    border-radius: 0.4rem;
+    color:#fff;
+  }
   #navigation .menu .lang {
     display: block;
     float: left;
@@ -811,7 +816,7 @@ button {
   }
 }
 .services {
-  background-color: #3490dc;
+  background-color: #125791;
   color: #FFF;
   padding: 4rem 1.5rem;
 }
@@ -1019,21 +1024,21 @@ button {
   }
 }
 /*
-Base03 		#002b36 
-Base02 		#073642 
-Base01 		#586e75 
-Base00 		#657b83 
-Base0 		#839496 
-Base1 		#93a1a1 
-Base2 		#eee8d5 
-Base3 		#fdf6e3 
-Yellow 		#b58900 
-Orange 		#cb4b16 
-Red 		#dc322f 
-Magenta 	#d33682 
-Violet 		#6c71c4 
-Blue 		#268bd2 
-Cyan 		#2aa198 
+Base03 		#002b36
+Base02 		#073642
+Base01 		#586e75
+Base00 		#657b83
+Base0 		#839496
+Base1 		#93a1a1
+Base2 		#eee8d5
+Base3 		#fdf6e3
+Yellow 		#b58900
+Orange 		#cb4b16
+Red 		#dc322f
+Magenta 	#d33682
+Violet 		#6c71c4
+Blue 		#268bd2
+Cyan 		#2aa198
 Green 		#859900
 
 */
