@@ -25,20 +25,16 @@
         <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
 
         {% block stylesheets %}
+            <link rel="stylesheet" href="/css/theme.css">
         {% endblock %}
 
         {% block javascripts %}
         {% endblock %}
-
-        <style>
-            body {background-color: #2e5cbf}
-            #logo {width: 100px}
-        </style>
     </head>
     <body>
         <section id="navigation">
           <a href="{{ path('page_index', {'_locale': _locale}) }}" class="front">
-            <img id="logo" src="/images/logo.svg">
+            <img src="/images/logo.svg">
           </a>
 
           <div class="menu-button">
@@ -65,5 +61,19 @@
           </nav>
         </section>
         {% block body %}{% endblock %}
+        {% if app.environment == 'dev' %}
+            <script type="module" src="http://localhost:5173/@vite/client"></script>
+            <script type="module">
+              import RefreshRuntime from 'http://localhost:5173/@react-refresh'
+              RefreshRuntime.injectIntoGlobalHook(window)
+              window.$RefreshReg$ = () => { }
+              window.$RefreshSig$ = () => (type) => type
+              window.__vite_plugin_react_preamble_installed__ = true
+            </script>
+            <script type="module" src="http://localhost:5173/assets/js/main.tsx"></script>
+        {% else %}
+            <script type="module" src="/js/main.js"></script>
+        {% endif %}
+
     </body>
 </html>
