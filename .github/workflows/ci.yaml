@@ -6,7 +6,7 @@ on:
       - develop
 
 jobs:
-  php-tests:
+  test:
     runs-on: ubuntu-latest
 
     steps:
@@ -22,3 +22,32 @@ jobs:
       run: composer install --no-interaction
     - name: Run PHPUnit tests
       run: bin/phpunit
+
+  deploy:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    needs: test
+    steps:
+      - name: Configure SSH
+        run: |
+          mkdir -p ~/.ssh/
+          echo "$SSH_KEY" > ~/.ssh/production.key
+          chmod 600 ~/.ssh/production.key
+          cat >>~/.ssh/config <<END
+          Host production
+          HostName $SSH_HOST
+          User $SSH_USER
+          IdentityFile ~/.ssh/production.key
+          StrictHostKeyChecking no
+          END
+        env:
+          SSH_USER: ${{ secrets.PRODUCTION_SSH_USER }}
+          SSH_KEY: ${{ secrets.PRODUCTION_SSH_KEY }}
+          SSH_HOST: ${{ secrets.PRODUCTION_SSH_HOST }}
+      - name: Deploy
+        run: ssh production "
+            cd $PRODUCTION_PATH
+            touch a
+            "
+        env:
+          PRODUCTION_PATH: ${{ secrets.PRODUCTION_PATH }}
