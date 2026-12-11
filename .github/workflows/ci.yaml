@@ -10,6 +10,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v6
-    - uses: php-actions/composer@v6
-    - uses: php-actions/phpunit@v4
+    - name: Checkout code
+      uses: actions/checkout@v6
+    - name: Setup PHP 8.4
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: '8.4'
+        extensions: mbstring
+        tools: composer
+    - name: Install dependencies (dev)
+      run: composer install --no-interaction
+    - name: Run PHPUnit tests
+      run: composer test
