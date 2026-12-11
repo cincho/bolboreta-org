@@ -21,4 +21,4 @@ jobs:
     - name: Install dependencies (dev)
       run: composer install --no-interaction
     - name: Run PHPUnit tests
-      run: composer test
+      run: bin/phpunit
