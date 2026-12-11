@@ -46,10 +46,9 @@ jobs:
           SSH_KEY: ${{ secrets.PRODUCTION_SSH_KEY }}
           SSH_HOST: ${{ secrets.PRODUCTION_SSH_HOST }}
       - name: Deploy
-        run: |
-          ssh production << 'EOF'
+        run: ssh production "
           cd $PRODUCTION_PATH
           touch a
-          EOF
+          "
         env:
           PRODUCTION_PATH: ${{ secrets.PRODUCTION_PATH }}
