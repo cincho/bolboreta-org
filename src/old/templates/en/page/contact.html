@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Contact',
+	'meta_description' => 'App, graphic and web design. We do and teach things in a fair an repectful way, delivering high quality.'
+  ]); ?>
+</head>
+<body>
+	<?= $this->render('en/partial/navigation.html'); ?>
+
+  <?= $this->render('header.html', [
+    'title' => 'Contact'
+  ]); ?>
+
+  <main id="main">
+    <div class="container">
+      <p>You can get in touch with us using <a href="mailto:info@bolboreta.org">info@bolboreta.org</a>
+    </div>
+  </main>
+
+    <?= $this->render('en/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

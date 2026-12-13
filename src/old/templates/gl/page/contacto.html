@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Contacto',
+	'meta_description' => 'Deseño de aplicacións, gráficos e páxinas web. Facemos e ensinamos de maneira respetuosa e xusta, ofrencendo alta calidade.'
+  ]); ?>
+</head>
+<body>
+	<?= $this->render('gl/partial/navigation.html'); ?>
+
+  <?= $this->render('header.html', [
+    'title' => 'Contacto'
+  ]); ?>
+
+  <main id="main">
+    <div class="container">
+      <p>Podes poñerte en contacto conosco mediante email en <a href="mailto:info@bolboreta.org">info@bolboreta.org</a>
+    </div>
+  </main>
+
+    <?= $this->render('gl/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

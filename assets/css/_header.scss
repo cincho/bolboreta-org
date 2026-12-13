@@ -1,0 +1,29 @@
+#header {
+  border-bottom: 1px solid #EEE;
+  height: 18rem;
+  margin-top: 100px;
+  position: relative;
+  text-align: center;
+
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 1.5rem;
+    right: 1.5rem;
+    transform: translateY(-50%);
+  }
+  .title {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    padding: 0 2rem;
+  }
+}
+
+@media all and (min-width: 768px) {
+  #header {
+    .title {
+      font-size: 4rem;
+    }
+  }
+}

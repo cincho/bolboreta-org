@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Archivo .gitignore general',
+	'meta_description' => 'Diseño de aplicaciones, gráficos y páginas web. Hacemos y enseñamos de manera respetuosa y justa, ofreciendo alta calidad.'
+  ]); ?>
+</head>
+<body>
+	<?= $this->render('es/partial/navigation.html'); ?>
+
+  <?= $this->render('header.html', [
+    'title' => 'Archivo .gitignore general'
+  ]); ?>
+
+	<section class="content article">
+	  <p>Alguna vez has sentido que estabas añadiendo una y otra vez las mismas líneas al archivo <code>.gitignore</code> de tus proyectos?</p>
+	  <p>Hay una solución muy simple para solventar este problema. Si trabajas en un entorno UNIX, simplemente crea un archivo <code>.gitignore</code> donde más te convenga, y ejecuta los siguientes comandos en tu terminal:</p>
+	  <p><code>touch ~/.gitignore</code></p>
+	  <p><code>git config --global core.excludesfile '~/.gitignore'</code></p>
+	  <p>En el comando anterior el fichero se ha creado en la caperta del usuario <code>/home/bolboreta</code>, que también se puede indicar como <code>~</code>.</p>
+	  <p>Cualquier archivo o carpeta que añadas al archivo general será ignorado en tus futuros projectos.</p>
+	</section>
+
+    <?= $this->render('es/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

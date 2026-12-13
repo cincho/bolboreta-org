@@ -11,13 +11,22 @@ export default defineConfig({
         ]),],
     publicDir: false,
     build: {
-      outDir: 'public/js',
+      outDir: 'public/build',
       emptyOutDir: true,
       rollupOptions: {
-        input: 'assets/js/main.tsx',
+        input: {
+          main: 'assets/js/main.tsx',
+          style: 'assets/css/main.scss',
+        },
         output: {
-          entryFileNames: 'main.js',
-          // assetFileNames: '[name].[ext]',
+          entryFileNames: 'js/main.js',
+          assetFileNames: (assetInfo) => {
+            if (assetInfo.name && assetInfo.name.endsWith('.css')) {
+              // Outputs dist/css/style.css
+              return 'css/[name][extname]';
+            }
+            return 'assets/[name][extname]';
+          },
         },
       },
     },

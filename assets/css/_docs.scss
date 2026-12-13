@@ -1,0 +1,85 @@
+
+.docs {
+	@include clear;
+	max-width: 1300px;
+	margin: 0 auto;
+	padding: 0 1.5rem;
+	width: 100%;
+	
+	.sidebar {
+		float: left;
+		padding: 0 2rem 0 0;
+		width: 100%;
+		
+		ul {
+			list-style: none;
+			
+			a {
+				color: $text-color;
+				display: inline-block;
+				padding: 0.4rem 0;
+				
+				&:active {
+					color: $blue;
+				}
+				&:hover {
+					color: $blue;
+					cursor: pointer;
+				}
+			}
+		}
+		
+	}
+	.sections {
+		columns: 1;
+		float: left;
+		padding: 2rem 0 0 2rem;
+		width: 100%;
+		
+		h2 {
+			font-size: 3rem;
+			font-weight: 600;
+			margin: 0.5rem 0 2rem 0;
+		}
+		h3 {
+			font-size: 2.2rem;
+		}
+	}
+}
+
+@media all and (min-width: 768px) {
+	.docs {
+		.sidebar {
+			width: 23rem;
+		}
+		.sections {
+			width: calc(100% - 23rem);
+		}
+	}
+}
+
+/*
+Base03 		#002b36 
+Base02 		#073642 
+Base01 		#586e75 
+Base00 		#657b83 
+Base0 		#839496 
+Base1 		#93a1a1 
+Base2 		#eee8d5 
+Base3 		#fdf6e3 
+Yellow 		#b58900 
+Orange 		#cb4b16 
+Red 		#dc322f 
+Magenta 	#d33682 
+Violet 		#6c71c4 
+Blue 		#268bd2 
+Cyan 		#2aa198 
+Green 		#859900
+
+*/
+
+code {
+  .var {
+  	color: #268bd2;
+  }
+}

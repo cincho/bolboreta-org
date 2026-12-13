@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Cookies',
+	'meta_description' => 'Deseño de aplicacións, gráficos e páxinas web. Facemos e ensinamos de maneira respetuosa e xusta, ofrencendo alta calidade.'
+  ]); ?>
+</head>
+<body>
+	<?= $this->render('gl/partial/navigation.html'); ?>
+
+
+  <?= $this->render('header.html', [
+    'title' => 'Cookies'
+  ]); ?>
+
+	<section class="content">
+	  <p>A nosa web non fai uso de cookies para o seu correcto funcionamento. As cookies son necesarias para, por exemplo, rexistrar a súa actividade ou recoñecer o seu usuario na sesión do navegador. En bolboreta.org non temos como obxectivo facer nengún seguemento da súa activade na nosa web, e cremos que vostede debe permanecer o máis anónimo posible, polo tanto non gardamos ninguna cookie no seu navegador</p>
+	</section>
+
+    <?= $this->render('gl/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

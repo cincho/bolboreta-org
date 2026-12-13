@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Licencia Pública Bolboreta',
+	'meta_description' => 'Diseño de aplicaciones, gráficos y páginas web. Hacemos y enseñamos de manera respetuosa y justa, ofreciendo alta calidad.'
+  ]); ?>
+</head>
+<body>
+	<?= $this->render('es/partial/navigation.html'); ?>
+
+  <?= $this->render('header.html', [
+    'title' => 'Licencia Pública Bolboreta'
+  ]); ?>
+
+	<section class="content">
+
+	<p>Este es un trabajo libre y sin restricciones liberado al dominio publico por los autores. Cualquiera puede copiar, modificar, publicar, usar, vender o distribuir el trabajo, con cualquier finalidad, comercial o no comercial, bajo cualquier circunstancia.</p>
+
+	<p>Para futuras actualizaciones de la licencia, por favor, consulte https://bolboreta.org/es/licencia.</p>
+
+	<p>Translations: <a href="/en/license">Inglés</a>, <a href="/gl/licenza">Gallego</a></p>
+	</section>
+
+    <?= $this->render('es/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

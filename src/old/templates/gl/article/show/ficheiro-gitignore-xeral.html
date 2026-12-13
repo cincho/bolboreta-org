@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Ficheiro .gitignore xeral',
+	'meta_description' => 'Deseño de aplicacións, gráficos e páxinas web. Facemos e ensinamos de maneira respetuosa e xusta, ofrencendo alta calidade.'
+  ]); ?>
+</head>
+<body>
+	<?= $this->render('gl/partial/navigation.html'); ?>
+
+	<?= $this->render('header.html', [
+      'title' => 'Ficheiro .gitignore xeral'
+    ]); ?>
+
+	<section class="content article">
+	
+	  <p>Algunha vez sentiches que estabas a engadir unha e outra vez as mismas liñas ao ficheiro <code>.gitignore</code> dos teus proxectos?</p>
+	  <p>Hai unha solución moi sinxela para solventar este problema. Se traballas nun entorno UNIX, simplemente crea un ficheiro <code>.gitignore</code> donde máis te conveña, e executa os seguintes comandos na túa terminal:</p>
+	  <p><code>touch ~/.gitignore</code></p>
+	  <p><code>git config --global core.excludesfile '~/.gitignore'</code></p>
+	  <p>No anterior comando o ficheiro creouse no cartafol do usuario <code>/home/bolboreta</code>, que tamén se pode indicar como <code>~</code>.</p>
+	  <p>Cualqueira ficheiro ou cartafol que engadas ao ficheiro xeral non será incluido en futuros proxectos.</p>
+	</section>
+
+    <?= $this->render('gl/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+#navigation {
+  border-top: 1px solid #EEE;
+	background-color: #f9f9f9;
+	left: 0;
+	right: 0;
+  padding: 1.5rem 3rem;
+  position: fixed;
+	top: 0;
+  z-index: 200;
+  @include clear;
+
+  #locale {
+      ul {
+          display: flex;
+          list-style-type: none;
+          justify-content: flex-end;
+          margin: 0;
+          padding: 0;
+
+          li {
+              a {
+                  font-size: 1.3rem;
+                  padding: 0 1rem;
+              }
+          }
+      }
+  }
+  .front {
+    display: block;
+    float: left;
+
+	img {
+    height: 3.5rem;
+		width: auto;
+	}
+  }
+  .menu {
+    background-color: #f9f9f9;
+    top: 7rem;
+    display: none;
+    padding: 1rem 2rem;
+    position: absolute;
+    right: 0;
+
+    &.open {
+      display: block;
+    }
+    .link {
+      color: $blue-dark;
+      cursor: pointer;
+      font-weight: 600;
+      text-transform: uppercase;
+      display: block;
+      padding: 0.8rem 1rem;
+
+      &:hover {
+        color: $blue;
+      }
+    }
+    .lang {
+      display: none;
+    }
+  }
+  .menu-button {
+    cursor: pointer;
+    display: block;
+    float: right;
+    margin-top: 1rem;
+
+    div {
+      display: block;
+      width: 2.5rem;
+      border: 1px solid #505050;
+      margin: 0.4rem 0;
+
+      &.top {
+      	width: 2.2rem;
+      }
+      &.middle {
+      	width: 1.9rem;
+      }
+    }
+    &.open,
+    &:hover {
+      div {
+        border-color: $blue;
+      }
+    }
+  }
+}
+
+@media all and (min-width: 768px) {
+  #navigation {
+  	border-top: none;
+  	border-bottom: 1px solid #EEE;
+  	bottom: auto;
+  	top: 0;
+
+    .menu {
+    	background-color: transparent;
+      display: block;
+      float: right;
+      padding: 0;
+      position: relative;
+      right: auto;
+      top: 0;
+
+      .link {
+        float: left;
+      }
+      .lang {
+        display: block;
+        float: left;
+        position: relative;
+
+        .alt {
+          background-color: #FFF;
+          max-height: 0;
+          overflow: hidden;
+          position: absolute;
+          left: 0;
+          top: 100%;
+
+          .link {
+            padding: 0.3rem 1rem;
+          }
+        }
+        &.open{
+          .alt {
+            max-height: 20rem;
+            opacity: 1;
+          }
+        }
+      }
+    }
+    .menu-button {
+      display: none;
+    }
+  }
+}

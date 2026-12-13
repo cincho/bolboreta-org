@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Bolboreta.org</title>
+  <link>https://www.bolboreta.org</link>
+  <description>Latest articles</description>
+
+  <?php foreach($articles as $article): ?>
+  <item>
+    <title><?= $article->getTitle(); ?></title>
+    <link>https://www.bolboreta.org/en/articles/<?= $article->getSlug(); ?></link>
+    <description><?= $article->getSummary(); ?></description>
+  </item>
+  <?php endforeach; ?>
+</channel>
+</rss>

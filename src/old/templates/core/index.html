@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Bolboreta PHP Framework',
+    'meta_description' => 'Light PHP framework.'
+  ]); ?>
+</head>
+<body>
+    <?= $this->render('en/partial/navigation.html', [
+        'logo' => '/images/code.svg'
+    ]); ?>
+
+    <?= $this->render('header.html', [
+      'title' => 'Bolboreta PHP Framework'
+    ]); ?>
+
+    <section class="content article">
+        <p>A simple, yet powerful, PHP framework. The aim of Core is to offer a quick way of prototyping web applications. Under active development, there are still many things that can changed, and even though is not thought out to be community based, it can be downloaded and tested.</p>
+        <p>Visit the <a href="/php-framework/docs">documentation page</a> to read and learn about core.</p>
+        <p>The code is public, open source and free. It can be downloaded using <code>git</code>: <code>git clone https://git.bolboreta.org/php-framework</code></p>
+    </section>
+
+    <?= $this->render('en/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

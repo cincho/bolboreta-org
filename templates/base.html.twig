@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{% block title %}{% endblock %}Bolboreta</title>
+        <title>{% block title %}Bolboreta{% endblock %}</title>
 
         <meta name="robots" content="index,follow">
         <meta name="language" content="{{ app.request.locale }}">
@@ -24,15 +24,46 @@
         <link rel="manifest" href="/site.webmanifest">
         <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
 
-        {% block stylesheets %}
-            <link rel="stylesheet" href="/css/theme.css">
-        {% endblock %}
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
 
-        {% block javascripts %}
-        {% endblock %}
+        {% if app.environment == 'dev' %}
+            <script type="module" src="http://localhost:5173/@vite/client"></script>
+            <script type="module">
+                import RefreshRuntime from 'http://localhost:5173/@react-refresh'
+                RefreshRuntime.injectIntoGlobalHook(window)
+                window.$RefreshReg$ = () => { }
+                window.$RefreshSig$ = () => (type) => type
+                window.__vite_plugin_react_preamble_installed__ = true
+            </script>
+            <link rel="stylesheet" href="http://localhost:5173/assets/css/main.scss">
+            <script type="module" src="http://localhost:5173/assets/js/main.tsx"></script>
+        {% else %}
+            <link rel="stylesheet" href="/build/css/style.css">
+            <script type="module" src="/build/js/main.js"></script>
+        {% endif %}
+        {% set current_route = app.request.attributes.get('_route') %}
+        {% set route_params = app.request.attributes.get('_route_params', {}) %}
+
+        {% if current_route starts with 'page_' %}
+            {% for locale in ['en', 'es', 'gl'] %}
+                <link rel="alternate" hreflang="{{ locale }}" href="{{ url(current_route, route_params|merge({'_locale': locale})) }}">
+            {% endfor %}
+            <link rel="alternate" hreflang="x-default" href="{{ url('root') }}">
+        {% endif %}
     </head>
     <body>
         <section id="navigation">
+            <div id="locale">
+                <ul>
+                {% for locale in ['en', 'es', 'gl'] %}
+                    {% if locale != app.request.locale %}
+                    <li><a href="{{ path('page_index', {_locale: locale}) }}">{{ ('locale.'~locale)|trans }}</a></li>
+                    {% endif %}
+                {% endfor %}
+                </ul>
+            <div>
           <a href="{{ path('page_index') }}" class="front">
             <img src="/images/logo.svg">
           </a>
@@ -44,23 +75,20 @@
           </div>
 
           <nav class="menu">
-            <a href="{{ path('page_about') }}" class="link highlight">Let's talk</a>
-            <a href="{{ path('page_about') }}" class="link">About</a>
+            <a href="{{ path('page_about_us') }}" class="link highlight">{{ 'Let\'s talk'|trans }}</a>
+            <a href="{{ path('page_about_us') }}" class="link">About</a>
             <a href="{{ path('page_index') }}" class="link">Webs</a>
             <a href="{{ path('page_index') }}" class="link">Apps</a>
-
-            <div class="lang">
-              <div class="link" class="active">{{ app.request.locale }}</div>
-              <div class="alt">
-                {% for locale in ['en', 'es', 'gl'] %}
-                    {% if locale != app.request.locale %}
-                    <a href="{{ path('page_index') }}" class="link">{{ locale }}</a>
-                    {% endif %}
-                {% endfor %}
-              </div>
-            </div>
           </nav>
         </section>
+
+        <header id="header">
+
+            <div class="container">
+                <h1 class="title">{% block h1 %}{% endblock %}</h1>
+                  <p class="intro">{% block intro %}{% endblock %}</p>
+            </div>
+        </header>
         {% block body %}{% endblock %}
 
         <footer id="footer">
@@ -68,7 +96,7 @@
             <nav role="navigation">
               <h3>Privacy</h3>
               <ul role="menu">
-                <li><a href="/en/cookies" role="menuitem">Cookies</a></li>
+                <li><a href="{{ path('page_cookies') }}" role="menuitem">Cookies</a></li>
                 <li><a href="/en/license" role="menuitem">License</a></li>
                 <li><a href="/en/privacy-policy" role="menuitem">Privacy Policy</a></li>
                 <li><a href="/en/terms-and-conditions" role="menuitem">Terms & Conditions</a></li>
@@ -104,21 +132,6 @@
           <div class="copy">Design, develop and published under <abbr title="Bolboreta Public License">BPL</abbr> license. . <?= date('Y'); ?> Bolboreta.
           </div>
         </footer>
-
-
-        {% if app.environment == 'dev' %}
-            <script type="module" src="http://localhost:5173/@vite/client"></script>
-            <script type="module">
-              import RefreshRuntime from 'http://localhost:5173/@react-refresh'
-              RefreshRuntime.injectIntoGlobalHook(window)
-              window.$RefreshReg$ = () => { }
-              window.$RefreshSig$ = () => (type) => type
-              window.__vite_plugin_react_preamble_installed__ = true
-            </script>
-            <script type="module" src="http://localhost:5173/assets/js/main.tsx"></script>
-        {% else %}
-            <script type="module" src="/js/main.js"></script>
-        {% endif %}
 
     </body>
 </html>

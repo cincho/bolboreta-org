@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <?= $this->render('head.html', [
+    'title' => 'Bolboreta PHP Framework Documentation',
+    'meta_description' => 'PHP framework.'
+  ]); ?>
+</head>
+<body>
+    <?= $this->render('en/partial/navigation.html', [
+        'logo' => '/images/code.svg'
+    ]); ?>
+
+    <?= $this->render('header.html', [
+      'title' => 'Documentation'
+    ]); ?>
+
+    <div class="docs">
+        <aside class="sidebar">
+            <ul>
+                <li><a>Getting Started</a>
+                    <ul>
+                        <li><a href="#welcome">Welcome</a></li>
+                        <li><a href="#requirements">Requirements</a></li>
+                        <li><a href="#requirements">Installation</a></li>
+                        <li><a href="#web-servers">Web Servers</a></li>
+                        <li><a href="#deployment">Deployment</a></li>
+                    </ul>
+                </li>
+                <li><a>Tutorial</a></li>
+                <li><a>Routing</a></a>
+                    <ul>
+                        <li><a>Overview</a></li>
+                        <li><a>Routes</a></li>
+                    </ul>
+                </li>
+                <li><a>Controllers</a></li>
+                <li><a>Models</a></li>
+                <li><a>Views</a></li>
+                <li><a>Middleware</a></li>
+                <li><a>Development</a></a>
+                    <ul>
+                        <li><a>Debugging</a></li>
+                        <li><a>Logging</a></li>
+                        <li><a>Testing</a></li>
+                        <li><a>Internationalization (I18n)</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+        <div class="sections">
+            <div id="search">
+              <input type="text" placeholder="Search the docs">
+            </div>
+            <h2 id="welcome">Welcome</h2>
+            <p>Welcome to Bolboreta PHP Framework, a framework that helps you build PHP based applications.</p>
+            <p>If you are new please take your time to read the documentation from start to finish, you might be able to complete the read in a couple of hours. If you already are familiar with the concepts of the framework you can navigate to the section you are interested in.</p>
+            <h3>Purpose</h3>
+            <p>The aim of this framework is to create quick applications with simple and mantianable source code. It just gives you the minimal set of tools in order to get started, anything else is totally under your control.</p>
+            <h2 id="requirements">System requirements</h2>
+            <p>PHP 7.4.</p>
+            <h2 id="installation">Installation</h2>
+            <p>You might have heard of Composer, a great tool to handle third party PHP libraries and dependencies. This framework does not require Composer in order to work, you can start by just doing <code>$ git clone https://git.bolboreta.org/php-framework</code>.</p>
+            <p>If you've downloaded the comcodessed version you are done. If you use composer you will need to include the following line in your script. You will also need this line if you want to include any Composer library.</p>
+            <p><code>require 'vendor/autoload.php';</code></p>
+            <p>As Composer is not required, no further mention to Composer will be made in the documentation. For more information visit https://getcomposer.org.</p>
+            <h2>Web Servers</h2>
+            <p>Typically a modern PHP application all HTTP requests received are sent to a single PHP file, usually <code>index.php</code> inside a public folder.</p>
+            <h3 id="web-servers">PHP built-in server</h3>
+            <p>Run the following command in a terminal to start with. Assuming your public accesible folder is named `public` and contains an `index.php`.</p>
+            <p><code>$ ENVIRONMENT=dev php -d variabble_order=EGPCS -S localhost:8000 -t public public/index.php</code></p>
+            <h3>Nginx</h3>
+          <p>Nginx ( /ˌɛndʒɪnˈɛks/ EN-jin-EKS) (stylized as NGINX, NGiИX or nginx) is a web server which can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache.</p>
+            <div><code>
+      server {
+        listen 80;
+        server_name example.com;
+        index index.php;
+        error_log /path/to/example.error.log;
+        access_log /path/to/example.access.log;
+        root /path/to/public;
+
+        location / {
+          try_files $uri /index.php$is_args$args;
+        }
+
+        location ~ \.php {
+          try_files $uri =404;
+          fastcgi_split_path_info ^(.+\.php)(/.+)$;
+          include fastcgi_params;
+          fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+          fastcgi_param SCRIPT_NAME $fastcgi_script_name;
+          fastcgi_index index.php;
+          fastcgi_pass 127.0.0.1:9000;
+        }
+      }
+          </code>
+          </div>
+          <h2 id="routing">Routing</h2>
+          <h3>How to create a route?</h3>
+          <p>You can define application routes using the <code>map</code> method from <code>Bolboreta\Framework\App</code> instance. The framework provides methods for the most popular HTTP methods. The <code>map</code> method accepts three parameters:</p>
+          <ol>
+            <li>An array of HTTP methods.</li>
+            <li>The route pattern with optional named parameters.</li>
+            <li>A callable.</li>
+          </ol>
+          <div>
+            <code>
+    $app = new Bolboreta\Framework\App();
+
+      $app->map(['GET'], '/foo/{bar}', function(Request $request, Response $response, array $args) {
+          // A response should always be returned.
+      });
+
+
+      $app->map(['GET'], '/foo/{bar}', App\Controller\FooController::class.':bar');
+            </code>
+          </div>
+        </div>
+    </div>
+
+
+    <?= $this->render('en/partial/footer.html'); ?>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

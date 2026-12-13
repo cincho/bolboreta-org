@@ -1,0 +1,38 @@
+$blue: #3490dc;
+$blue-dark: #1f2e41;
+
+$text-color: #1f2e41;
+$container-width: 1024px;
+
+$h1-color: $text-color;
+$h2-color: $text-color;
+$h3-color: $text-color;
+$h4-color: $text-color;
+$h5-color: $text-color;
+$h6-color: $text-color;
+
+$link-color: #3490dc;
+$link-hover-color: #5ea5fe;
+
+$button-color: #FFF;
+$button-background-color: #5ea5fe;
+$button-border-color: transparent;
+$button-border-width: 1px;
+$button-hover-color: #FBBA4B;
+$button-hover-background-color: transparent;
+$button-hover-border-color: #FBBA4B;
+$button-border-radius: 0;
+
+$placeholder-color: #a4aab3;
+
+$check-color: #00C0CF;
+$check-border-color: #00C0CF;
+
+
+@mixin clear {
+    &:after {
+        clear: both;
+        content: " ";
+        display: block;
+    }
+}
