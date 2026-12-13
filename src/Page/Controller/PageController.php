@@ -48,4 +48,14 @@ class PageController extends AbstractController
     {
         return $this->render('page/cookies.html.twig');
     }
+
+    #[Route([
+        'en' => '/contact-us',
+        'es' => '/contactanos',
+        'gl' => '/contactanos',
+    ], name: 'page_contact_us')]
+    public function contactUs(): Response
+    {
+        return $this->render('page/contact_us.html.twig');
+    }
 }

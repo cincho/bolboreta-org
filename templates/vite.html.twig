@@ -1,0 +1,15 @@
+{% if app.environment == 'dev' %}
+    <script type="module" src="http://localhost:5173/@vite/client"></script>
+    <script type="module">
+        import RefreshRuntime from 'http://localhost:5173/@react-refresh'
+        RefreshRuntime.injectIntoGlobalHook(window)
+        window.$RefreshReg$ = () => { }
+        window.$RefreshSig$ = () => (type) => type
+        window.__vite_plugin_react_preamble_installed__ = true
+    </script>
+    <link rel="stylesheet" href="http://localhost:5173/assets/css/main.scss">
+    <script type="module" src="http://localhost:5173/assets/js/main.tsx"></script>
+{% else %}
+    <link rel="stylesheet" href="/build/css/style.css">
+    <script type="module" src="/build/js/main.js"></script>
+{% endif %}

@@ -1,26 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <?= $this->render('head.html', [
-    'title' => 'History',
-	'meta_description' => 'App, graphic and web design. We do and teach things in a fair an repectful way, delivering high quality.'
-  ]); ?>
-</head>
-<body>
-	<?= $this->render('en/partial/navigation.html'); ?>
+{% extends 'base.html.twig' %}
 
-  <?= $this->render('header.html', [
-    'title' => 'History'
-  ]); ?>
+{% block title %}{{ 'page.history.title'|trans }} | {{ parent() }}{% endblock %}
+{% block h1 %}{{ 'page.history.header'|trans|raw }}{% endblock %}
 
-    <div class="info">
-        <div class="container">
-           We are completing some improvements in our website, we will be back shortly.
-        </div>
-    </div>
-
-    <?= $this->render('en/partial/footer.html'); ?>
-
-    <script src="/js/app.js"></script>
-</body>
-</html>
+{% block body %}
+{% endblock %}

@@ -28,21 +28,8 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
 
-        {% if app.environment == 'dev' %}
-            <script type="module" src="http://localhost:5173/@vite/client"></script>
-            <script type="module">
-                import RefreshRuntime from 'http://localhost:5173/@react-refresh'
-                RefreshRuntime.injectIntoGlobalHook(window)
-                window.$RefreshReg$ = () => { }
-                window.$RefreshSig$ = () => (type) => type
-                window.__vite_plugin_react_preamble_installed__ = true
-            </script>
-            <link rel="stylesheet" href="http://localhost:5173/assets/css/main.scss">
-            <script type="module" src="http://localhost:5173/assets/js/main.tsx"></script>
-        {% else %}
-            <link rel="stylesheet" href="/build/css/style.css">
-            <script type="module" src="/build/js/main.js"></script>
-        {% endif %}
+        {% include 'vite.html.twig' %}
+
         {% set current_route = app.request.attributes.get('_route') %}
         {% set route_params = app.request.attributes.get('_route_params', {}) %}
 
@@ -75,7 +62,7 @@
           </div>
 
           <nav class="menu">
-            <a href="{{ path('page_about_us') }}" class="link highlight">{{ 'Let\'s talk'|trans }}</a>
+            <a href="{{ path('page_contact_us') }}" class="link highlight">{{ 'Let\'s talk'|trans }}</a>
             <a href="{{ path('page_about_us') }}" class="link">About</a>
             <a href="{{ path('page_index') }}" class="link">Webs</a>
             <a href="{{ path('page_index') }}" class="link">Apps</a>
@@ -116,7 +103,7 @@
               <h3>Get to Know Us</h3>
               <ul role="menu">
                 <li><a href="/en/articles" role="menuitem">Articles</a></li>
-                <li><a href="/en/contact" role="menuitem">Contact</a></li>
+                <li><a href="{{ path('page_contact_us') }}" role="menuitem">Contact</a></li>
                 <li><a href="/en/history" role="menuitem">History</a></li>
                 <li><a href="/en/technologies" role="menuitem">Technologies</a></li>
                 <li><a href="/en/values" role="menuitem">Values</a></li>
