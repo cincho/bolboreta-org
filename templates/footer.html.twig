@@ -1,0 +1,35 @@
+<footer id="footer">
+    <div class="menus">
+    <nav role="navigation">
+        <h3>Privacy</h3>
+        <ul role="menu">
+        <li><a href="{{ path('page_cookies') }}" role="menuitem">Cookies</a></li>
+        <li><a href="{{ path('page_license') }}" role="menuitem">License</a></li>
+        <li><a href="/en/privacy-policy" role="menuitem">Privacy Policy</a></li>
+        <li><a href="/en/terms-and-conditions" role="menuitem">Terms & Conditions</a></li>
+        </ul>
+    </nav>
+    <nav role="navigation">
+        <h3>Services</h3>
+        <ul role="menu">
+        <li><a href="/en/apps" role="menuitem">App Design</a></li>
+        <li><a href="/en/graphics" role="menuitem">Graphic Design</a></li>
+        <li><a href="/en/webs" role="menuitem">Web Design</a></li>
+        </ul>
+    </nav>
+    <nav role="navigation">
+        <h3>Get to Know Us</h3>
+        <ul role="menu">
+        <li><a href="/en/articles" role="menuitem">Articles</a></li>
+        <li><a href="{{ path('page_contact_us') }}" role="menuitem">Contact</a></li>
+        </ul>
+    </nav>
+    </div>
+    <div class="info">
+    <a href="{{ path('page_index') }}" class="logo">
+        <img src="/images/logo.svg">
+    </a>
+    <a href="mailto:{{ company_email }}">{{ company_email }}</a>
+    </div>
+    <div class="copy">Design, develop and published under <abbr title="Bolboreta Public License">BPL</abbr> license. {{ 'now'|date('Y') }} Bolboreta.</div>
+</footer>

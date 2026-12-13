@@ -9,6 +9,7 @@ return static function (ContainerConfigurator $container): void {
     $parameters = $container->parameters();
 
     $parameters->set('app.supported_locales', 'en|es|gl');
+    $parameters->set('app.company_email', 'hello@bolboreta.org');
 
     $services
         ->defaults()

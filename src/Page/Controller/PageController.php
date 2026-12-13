@@ -58,4 +58,14 @@ class PageController extends AbstractController
     {
         return $this->render('page/contact_us.html.twig');
     }
+
+    #[Route([
+        'en' => '/license',
+        'es' => '/licencia',
+        'gl' => '/licenza',
+    ], name: 'page_license')]
+    public function license(): Response
+    {
+        return $this->render('page/license.html.twig');
+    }
 }

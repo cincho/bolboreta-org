@@ -1,39 +1,86 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <?= $this->render('head.html', [
-    'title' => 'Privacy Policy',
-	'meta_description' => 'App, graphic and web design. We do and teach things in a fair an repectful way, delivering high quality.'
-  ]); ?>
-</head>
-<body>
-	<?= $this->render('en/partial/navigation.html'); ?>
+{% extends 'base.html.twig' %}
 
-  <?= $this->render('header.html', [
-    'title' => 'Privacy Policy'
-  ]); ?>
+{% block title %}{{ 'page.privacy_policy.title'|trans }} | {{ parent() }}{% endblock %}
+{% block header %}{{ 'page.privacy_policy.header'|trans|raw }}{% endblock %}
 
-	<section class="content">
-	  <p>Your privacy is important to us. It is bolboreta.org's policy to respect your privacy regarding any information we may collect from you across our website, https://bolboreta.org, and other sites we own and operate.</p>
+{% block body %}
 
-	  <p>We only ask for personal information when we truly need it to provide a service to you. We collect it by fair and lawful means, with your knowledge and consent. We also let you know why we’re collecting it and how it will be used.</p>
 
-	  <p>We only retain collected information for as long as necessary to provide you with your requested service. What data we store, we’ll protect within commercially acceptable means to prevent loss and theft, as well as unauthorised access, disclosure, copying, use or modification.</p>
+Privacy Policy
 
-	  <p>We don’t share any personally identifying information publicly or with third-parties, except when required to by law.</p>
+Last Updated: [Date]
+At [Agency Name] ("we," "us," or "our"), we are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, store, and protect your personal data when you visit our website [Website URL] or use our web design, development, and digital services.
+For the purposes of the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, the data controller is [Agency Name], located at [Business Address].
 
-	  <p>Our website may link to external sites that are not operated by us. Please be aware that we have no control over the content and practices of these sites, and cannot accept responsibility or liability for their respective privacy policies.</p>
+1. Information We Collect
 
-	  <p>You are free to refuse our request for your personal information, with the understanding that we may be unable to provide you with some of your desired services.</p>
+We may collect and process the following types of personal data:
+• Contact and Enquiry Data: Your name, email address, phone number, company name, and project details when you fill out a contact form, request a quote, or communicate with us.
+• Client and Billing Data: Invoicing details, payment information, and contract records when you engage us for agency services.
+• Project & Technical Access Data: Login credentials, hosting details, CMS access, and domain registrar information you temporarily provide so we can build, maintain, or audit your website.
+• Website Usage & Technical Data: Your IP address, browser type, operating system, referral sources, and pages visited, collected automatically via cookies and analytics tools.
 
-	  <p>Your continued use of our website will be regarded as acceptance of our practices around privacy and personal information. If you have any questions about how we handle user data and personal information, feel free to contact us.</p>
+2. How We Use Your Information
 
-	  <p>This policy is effective as of 29 August 2018.</p>
+We use your personal data to:
+• Respond to your enquiries, prepare project proposals, and provide quotes.
+• Deliver, manage, and support our web design, development, and maintenance services.
+• Process invoices, payments, and maintain accurate accounting records.
+• Improve our website's performance, security, and user experience.
+• Send occasional agency updates or marketing emails (only where you have opted in or where permitted by law, and you can opt out at any time).
 
-	</section>
+3. Legal Basis for Processing (UK GDPR)
 
-    <?= $this->render('en/partial/footer.html'); ?>
+We rely on the following legal bases to process your personal data:
+• Contractual Necessity: To take steps at your request before entering into a contract (such as quoting a project) or to fulfil our contractual obligations to you.
+• Legitimate Interests: To run and grow our agency, respond to business enquiries, secure our systems, and analyse website traffic.
+• Legal Obligation: To comply with UK tax, accounting, and regulatory laws.
+• Consent: Where you have explicitly agreed to receive marketing communications or non-essential cookies.
 
-    <script src="/js/app.js"></script>
-</body>
-</html>
+4. Sharing Your Information
+
+We do not sell or rent your personal data. We may share your information with trusted third-party service providers who help us run our business, including:
+• Hosting and Infrastructure Providers: (e.g., [Hosting Provider, e.g., AWS, Cloudways, SiteGround])
+• Analytics Tools: (e.g., [Analytics Tool, e.g., Google Analytics, Plausible])
+• CRM and Project Management Software: (e.g., [Tools, e.g., HubSpot, Notion, Trello])
+• Accounting and Payment Processors: (e.g., [Tools, e.g., Xero, Stripe])
+All third-party providers are required to keep your data secure and process it only in accordance with our instructions and applicable data protection laws.
+
+5. Client End-User Data (Data Processor Role)
+
+When we build, host, or maintain websites on behalf of our clients, we may occasionally have access to personal data belonging to our clients' website visitors or customers. In these situations, our client acts as the Data Controller and [Agency Name] acts strictly as a Data Processor, handling that data only on the client's documented instructions and under our service agreement.
+
+6. Cookies
+
+Our website uses cookies to distinguish you from other users, remember your preferences, and analyse site traffic. You can manage or disable cookies through your browser settings or via our cookie consent banner at any time.
+
+7. Data Retention
+
+We retain your personal data only for as long as necessary to fulfil the purposes we collected it for:
+• Enquiry data: Retained for up to [e.g., 12–24 months] if no project goes ahead.
+• Client and financial records: Retained for [e.g., 6–7 years] to comply with UK tax and accounting laws.
+• Temporary client credentials: Deleted or revoked promptly once project work is completed, unless ongoing maintenance is agreed.
+
+8. Data Security
+
+We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, loss, or misuse, including SSL encryption, secure password managers, and restricted access controls.
+
+9. Your Data Protection Rights
+
+Under UK data protection law, you have the right to:
+• Access a copy of the personal data we hold about you.
+• Rectify any inaccurate or incomplete data.
+• Erase your personal data ("right to be forgotten") in certain circumstances.
+• Restrict or object to how we process your data.
+• Data portability (receive your data in a structured, machine-readable format).
+• Withdraw consent at any time where processing is based on consent.
+To exercise any of these rights, please contact us at [Privacy Email Address]. You also have the right to lodge a complaint with the Information Commissioner's Office (ICO) at ico.org.uk.
+
+10. Contact Us
+
+If you have any questions about this Privacy Policy or how we handle your data, please contact:
+[Agency Name]
+Email: [Email Address]
+Address: [Business Address]
+
+{% endblock %}

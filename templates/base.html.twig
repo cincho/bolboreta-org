@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html>
-    <head>
+    <head lang="{{ app.request.locale }}">
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{% block title %}Bolboreta{% endblock %}</title>
+        <title>{% block title %}{{ 'page.title'|trans }}{% endblock %}</title>
 
         <meta name="robots" content="index,follow">
         <meta name="language" content="{{ app.request.locale }}">
-        <meta name="description" content="">
-        <meta name="keywords" content="">
+        <meta name="description" content="{% block description %}{{ 'page.description'|trans }}{% endblock %}">
+        <meta name="keywords" content="{% block keywords %}{{ 'page.keywords'|trans }}{% endblock %}">
         <meta name="msapplication-TileColor" content="#2b5797">
         <meta name="theme-color" content="#2b5797">
 
-        <meta property="og:title" content="">
-        <meta property="og:description" content="">
+        <meta property="og:title" content="{{ block('title') }}">
+        <meta property="og:description" content="{{ block('description') }}">
         <meta property="og:type" content="website">
         <meta property="og:url" content="">
         <meta property="og:image" content="/images/logo.png">
@@ -41,84 +41,12 @@
         {% endif %}
     </head>
     <body>
-        <section id="navigation">
-            <div id="locale">
-                <ul>
-                {% for locale in ['en', 'es', 'gl'] %}
-                    {% if locale != app.request.locale %}
-                    <li><a href="{{ path('page_index', {_locale: locale}) }}">{{ ('locale.'~locale)|trans }}</a></li>
-                    {% endif %}
-                {% endfor %}
-                </ul>
-            <div>
-          <a href="{{ path('page_index') }}" class="front">
-            <img src="/images/logo.svg">
-          </a>
+        {% include 'navigation.html.twig' %}
+        {% include 'header.html.twig' %}
 
-          <div class="menu-button">
-            <div class="top"></div>
-            <div class="middle"></div>
-            <div class="bottom"></div>
-          </div>
-
-          <nav class="menu">
-            <a href="{{ path('page_contact_us') }}" class="link highlight">{{ 'Let\'s talk'|trans }}</a>
-            <a href="{{ path('page_about_us') }}" class="link">About</a>
-            <a href="{{ path('page_index') }}" class="link">Webs</a>
-            <a href="{{ path('page_index') }}" class="link">Apps</a>
-          </nav>
-        </section>
-
-        <header id="header">
-
-            <div class="container">
-                <h1 class="title">{% block h1 %}{% endblock %}</h1>
-                  <p class="intro">{% block intro %}{% endblock %}</p>
-            </div>
-        </header>
         {% block body %}{% endblock %}
 
-        <footer id="footer">
-          <div class="menus">
-            <nav role="navigation">
-              <h3>Privacy</h3>
-              <ul role="menu">
-                <li><a href="{{ path('page_cookies') }}" role="menuitem">Cookies</a></li>
-                <li><a href="/en/license" role="menuitem">License</a></li>
-                <li><a href="/en/privacy-policy" role="menuitem">Privacy Policy</a></li>
-                <li><a href="/en/terms-and-conditions" role="menuitem">Terms & Conditions</a></li>
-              </ul>
-            </nav>
-            <nav role="navigation">
-              <h3>Services</h3>
-              <ul role="menu">
-                <li><a href="/en/apps" role="menuitem">App Design</a></li>
-                <li><a href="/en/graphics" role="menuitem">Graphic Design</a></li>
-                <li><a href="/en/marketing" role="menuitem">Marketing</a></li>
-                <li><a href="/en/seo" role="menuitem">SEO</a></li>
-                <li><a href="/en/webs" role="menuitem">Web Design</a></li>
-              </ul>
-            </nav>
-            <nav role="navigation">
-              <h3>Get to Know Us</h3>
-              <ul role="menu">
-                <li><a href="/en/articles" role="menuitem">Articles</a></li>
-                <li><a href="{{ path('page_contact_us') }}" role="menuitem">Contact</a></li>
-                <li><a href="/en/history" role="menuitem">History</a></li>
-                <li><a href="/en/technologies" role="menuitem">Technologies</a></li>
-                <li><a href="/en/values" role="menuitem">Values</a></li>
-              </ul>
-            </nav>
-          </div>
-          <div class="info">
-            <a href="{{ path('page_index') }}" class="logo">
-              <img src="/images/logo.svg">
-            </a>
-            <a href="mailto:hello@bolboreta.org">hello@bolboreta.org</a>
-          </div>
-          <div class="copy">Design, develop and published under <abbr title="Bolboreta Public License">BPL</abbr> license. . <?= date('Y'); ?> Bolboreta.
-          </div>
-        </footer>
+        {% include 'footer.html.twig' %}
 
     </body>
 </html>

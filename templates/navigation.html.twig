@@ -1,0 +1,32 @@
+<section id="navigation">
+    <div>
+        <ul>
+        {% for locale in ['en', 'es', 'gl'] %}
+            {% if locale != app.request.locale %}
+            <li><a href="{{ path('page_index', {_locale: locale}) }}">{{ ('locale.'~locale)|trans }}</a></li>
+            {% endif %}
+        {% endfor %}
+        </ul>
+    </div>
+
+    <div>
+        <a href="{{ path('page_index') }}">
+            <img src="/images/logo.svg" alt="Logo">
+        </a>
+
+        <div class="menu-button">
+            <div class="top"></div>
+            <div class="middle"></div>
+            <div class="bottom"></div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="{{ path('page_contact_us') }}" class=" highlight">{{ 'Let\'s talk'|trans }}</a></li>
+                <li><a href="{{ path('page_about_us') }}" class="">About</a></li>
+                <li><a href="{{ path('page_index') }}" class="">Webs</a></li>
+                <li><a href="{{ path('page_index') }}" class="">Apps</a></li>
+            </ul>
+        </nav>
+    </div>
+</section>

@@ -28,11 +28,8 @@ $placeholder-color: #a4aab3;
 $check-color: #00C0CF;
 $check-border-color: #00C0CF;
 
-
-@mixin clear {
-    &:after {
-        clear: both;
-        content: " ";
-        display: block;
-    }
+:root {
+    --blue: #3490dc;
+    --dark-blue: #2e5bbb;
+    --light-blue: #e3f2ff;
 }

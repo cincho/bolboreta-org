@@ -28,11 +28,8 @@
       background-color: #e2e8ee;
       border-radius: 0.6rem;
       color: $blue;
-      padding: 1rem 2rem;    
+      padding: 1rem 2rem;
     }
-  }
-  .container {
-    @include clear;  
   }
   .section {
     display: block;
@@ -48,7 +45,7 @@
       margin-bottom: 0;
       padding: 0 2rem;
       width: 25%;
-    
+
       .link {
         text-align: center;
       }
