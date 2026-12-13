@@ -10,4 +10,6 @@ return [
     'page.about_us.title' => 'Sobre nosotros',
     'page.about_us.header' => 'El <span class="galego">estudio</span> (nosotros).',
     'page.index.header' => 'Donde las buenas ideas cogen <span class="galego">vuelo</span>.',
+    'page.cookies.header' => '<span class="galego">Cookies</span>.',
+    'page.cookies.intro' => 'Hablemos de cookies, aunque preferimos la empanada.',
 ];

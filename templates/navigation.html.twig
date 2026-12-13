@@ -3,7 +3,7 @@
         <ul>
         {% for locale in ['en', 'es', 'gl'] %}
             {% if locale != app.request.locale %}
-            <li><a href="{{ path('page_index', {_locale: locale}) }}">{{ ('locale.'~locale)|trans }}</a></li>
+            <li><a href="{{ path(current_route, {_locale: locale}) }}">{{ ('locale.'~locale)|trans }}</a></li>
             {% endif %}
         {% endfor %}
         </ul>
