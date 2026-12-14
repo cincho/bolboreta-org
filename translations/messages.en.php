@@ -9,6 +9,7 @@ return [
     'navigation.main.about_us' => 'The agency',
     'navigation.main.websites' => 'Websites',
     'navigation.main.apps' => 'Apps',
+    'navigation.main.ai' => 'AI',
 
     'navigation.footer.contact_us' => 'Contact us',
     'navigation.footer.about_us' => 'The agency',
@@ -16,6 +17,7 @@ return [
     'navigation.footer.articles' => 'Articles',
     'navigation.footer.cookies' => 'Cookies',
     'navigation.footer.apps' => 'Apps',
+    'navigation.footer.ai' => 'AI',
     'navigation.footer.license' => 'License',
     'navigation.footer.privacy_policy' => 'Privacy policy',
     'navigation.footer.terms' => 'Terms and conditions',
@@ -74,6 +76,17 @@ return [
     'page.contact_us.header' => 'Let\'s talk.',
     'page.contact_us.intro' => 'How to get in touch with us.',
     'page.contact_us.body' => 'You can get in touch with us at',
+
+    'page.ai.title' => 'Artificial intelligence',
+    'page.ai.header' => 'AI with <span class="galego">sentidiño</span>.',
+    'page.ai.intro' => 'Artificial intelligence (AI) without magic or parvadas. We build it into the tools you already use: custom apps, CRMs, websites and the processes behind them. No extra tab, no new system to learn.',
+    'page.ai.workflow.title' => 'AI inside your apps and processes',
+    'page.ai.workflow.body' => 'We add AI where the work already happens. In a custom app it can read a document, pull out the key data and put it in the right place. On a website it can answer common questions from your own content or route an enquiry to the right person. In a CRM it can summarise a client history or draft a reply for your team to check. Your people keep using the same tools, and the boring steps disappear.',
+    'page.ai.safe.title' => 'Safe by design',
+    'page.ai.safe.body' => 'Your customer data stays yours. We use only what each task needs, keep a person in charge of anything that affects a customer and write down what the tool can and cannot do. We do not train models on your data or send private details to a service just because it is trendy. Clear scope, clear data, no surprises.',
+    'page.ai.steps.title' => 'Small steps, no headaches',
+    'page.ai.steps.body' => 'We pick one step in an app, a website or a process, try a small change and measure the time it saves. If it works, we build on it. If it does not, we stop and try something else. You get a fixed quote, plain explanations and a tool your team can use without a manual. Zero parvadas.',
+    'page.ai.cta' => 'Let\'s talk',
 
     'page.apps.title' => 'Apps',
     'page.apps.header' => 'Software with <span class="galego">sentidiño</span>.',

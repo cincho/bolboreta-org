@@ -40,6 +40,16 @@ class PageController extends AbstractController
     }
 
     #[Route([
+        'en' => '/artificial-intelligence',
+        'es' => '/inteligencia-artificial',
+        'gl' => '/intelixencia-artificial',
+    ], name: 'page_ai')]
+    public function ai(): Response
+    {
+        return $this->render('page/ai.html.twig');
+    }
+
+    #[Route([
         'en' => '/apps',
         'es' => '/aplicaciones',
         'gl' => '/aplicacions',

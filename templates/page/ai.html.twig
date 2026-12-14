@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'page.ai.title'|trans }} | {{ parent() }}{% endblock %}
+{% block header %}{{ 'page.ai.header'|trans|raw }}{% endblock %}
+{% block intro %}{{ 'page.ai.intro'|trans }}{% endblock %}
+
+{% block body %}
+<div class="services">
+    <div class="container">
+        <div class="section">
+            <h3>{{ 'page.ai.workflow.title'|trans }}</h3>
+            <p>{{ 'page.ai.workflow.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.ai.safe.title'|trans }}</h3>
+            <p>{{ 'page.ai.safe.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.ai.steps.title'|trans }}</h3>
+            <p>{{ 'page.ai.steps.body'|trans }}</p>
+            <div class="link"><a href="{{ path('page_contact_us') }}">{{ 'page.ai.cta'|trans }}</a></div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -35,6 +35,9 @@ class PageControllerTest extends WebTestCase
         yield 'About us (en)' => ['page_about_us.en'];
         yield 'About us (es)' => ['page_about_us.es'];
         yield 'About us (gl)' => ['page_about_us.gl'];
+        yield 'AI (en)' => ['page_ai.en'];
+        yield 'AI (es)' => ['page_ai.es'];
+        yield 'AI (gl)' => ['page_ai.gl'];
         yield 'Apps (en)' => ['page_apps.en'];
         yield 'Apps (es)' => ['page_apps.es'];
         yield 'Apps (gl)' => ['page_apps.gl'];

@@ -51,6 +51,7 @@ Each locale has a path prefix: `/en`, `/es` and `/gl`. `/` redirects to the lang
 | --- | --- | --- | --- |
 | Home | `/en` | `/es` | `/gl` |
 | About us | `/en/about-us` | `/es/sobre-nosotros` | `/gl/sobre-nos` |
+| AI | `/en/artificial-intelligence` | `/es/inteligencia-artificial` | `/gl/intelixencia-artificial` |
 | Apps | `/en/apps` | `/es/aplicaciones` | `/gl/aplicacions` |
 | Websites | `/en/websites` | `/es/paginas-web` | `/gl/paxinas-web` |
 | Contact | `/en/contact-us` | `/es/contactanos` | `/gl/contactanos` |
