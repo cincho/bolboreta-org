@@ -30,6 +30,13 @@ main.container {
     section + section {
         margin-top: 4rem;
     }
+    h2 {
+        font-family: 'Playwrite AU SA', system-ui;
+        font-size: 2rem;
+        font-weight: 400;
+        margin-bottom: 2rem;
+        margin-top: 1rem;
+    }
 }
 
 section.content {

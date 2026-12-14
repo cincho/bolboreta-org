@@ -88,14 +88,14 @@ return [
     'page.license.body_1' => 'Esta obra es libre y sin restricciones, publicada en el dominio público por los autores. Cualquiera puede copiar, modificar, publicar, usar, vender o distribuir la obra, con cualquier propósito, comercial o no comercial, y por cualquier medio.',
     'page.license.body_2' => 'Para futuras actualizaciones de esta licencia, visita esta página.',
     'page.terms.title' => 'Términos y condiciones',
-    'page.terms.header' => '<span class="galego">Condiciones</span>.',
+    'page.terms.header' => 'Términos y <span class="galego">condiciones</span>.',
     'page.terms.body' => 'Nuestros términos y condiciones completos están en preparación. Si necesitas una copia antes de que se publiquen, contáctanos y te la enviaremos.',
     'page.privacy_policy.title' => 'Política de privacidad',
-    'page.privacy_policy.header' => '<span class="galego">Política</span> de privacidad.',
+    'page.privacy_policy.header' => 'Política de <span class="galego">privacidad</span>.',
     'page.privacy_policy.body' => <<<'HTML'
-<p>Última actualización: [Fecha]</p>
-<p>En [Nombre de la agencia] ("nosotros", "nos" o "nuestro") nos comprometemos a proteger y respetar tu privacidad. Esta Política de privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tus datos personales cuando visitas nuestro sitio web [URL del sitio web] o utilizas nuestros servicios de diseño web, desarrollo y servicios digitales.</p>
-<p>A los efectos del Reglamento General de Protección de Datos del Reino Unido (UK GDPR) y la Ley de Protección de Datos de 2018, el responsable del tratamiento es [Nombre de la agencia], con domicilio en [Dirección de la empresa].</p>
+<p>Última actualización: Diciembre 2026</p>
+<p>En Bolboreta ("nosotros", "nos" o "nuestro") nos comprometemos a proteger y respetar tu privacidad. Esta Política de privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tus datos personales cuando visitas nuestro sitio web [URL del sitio web] o utilizas nuestros servicios de diseño web, desarrollo y servicios digitales.</p>
+<p>A los efectos del Reglamento General de Protección de Datos del Reino Unido (UK GDPR) y la Ley de Protección de Datos de 2018, el responsable del tratamiento es Bolboreta, con domicilio en [Dirección de la empresa].</p>
 
 <h2>1. Información que recopilamos</h2>
 <p>Podemos recopilar y tratar los siguientes tipos de datos personales:</p>
@@ -166,7 +166,7 @@ return [
 
 <h2>10. Contacto</h2>
 <p>Si tienes alguna pregunta sobre esta Política de privacidad o sobre cómo tratamos tus datos, ponte en contacto con:</p>
-<p>[Nombre de la agencia]<br>Correo electrónico: [Correo electrónico]<br>Dirección: [Dirección de la empresa]</p>
+<p>Bolboreta<br>Correo electrónico: [Correo electrónico]<br>Dirección: [Dirección de la empresa]</p>
 HTML,
     'page.cookies.header' => '<span class="galego">Cookies</span>.',
     'page.cookies.intro' => 'Hablemos de cookies, aunque preferimos la empanada.',

@@ -88,14 +88,14 @@ return [
     'page.license.body_1' => 'Esta obra é libre e sen restricións, publicada no dominio público polos autores. Calquera pode copiar, modificar, publicar, usar, vender ou distribuír a obra, con calquera propósito, comercial ou non comercial, e por calquera medio.',
     'page.license.body_2' => 'Para futuras actualizacións desta licenza, visita esta páxina.',
     'page.terms.title' => 'Termos e condicións',
-    'page.terms.header' => '<span class="galego">Condicións</span>.',
+    'page.terms.header' => 'Termos e <span class="galego">condicións</span>.',
     'page.terms.body' => 'Os nosos termos e condicións completos están en preparación. Se precisas unha copia antes de que se publiquen, contacta connosco e enviarémoscha.',
     'page.privacy_policy.title' => 'Política de privacidade',
-    'page.privacy_policy.header' => '<span class="galego">Política</span> de privacidade.',
+    'page.privacy_policy.header' => 'Política de <span class="galego">privacidade</span>.',
     'page.privacy_policy.body' => <<<'HTML'
-<p>Última actualización: [Data]</p>
-<p>En [Nome da axencia] ("nós", "nos" ou "noso") comprometémonos a protexer e respectar a túa privacidade. Esta Política de privacidade explica como recollemos, usamos, almacenamos e protexemos os teus datos persoais cando visitas o noso sitio web [URL do sitio web] ou utilizas os nosos servizos de deseño web, desenvolvemento e servizos dixitais.</p>
-<p>Aos efectos do Regulamento Xeral de Protección de Datos do Reino Unido (UK GDPR) e da Lei de Protección de Datos de 2018, o responsable do tratamento é [Nome da axencia], con domicilio en [Dirección da empresa].</p>
+<p>Última actualización: Decembro 2026</p>
+<p>En Bolboreta ("nós", "nos" ou "noso") comprometémonos a protexer e respectar a túa privacidade. Esta Política de privacidade explica como recollemos, usamos, almacenamos e protexemos os teus datos persoais cando visitas o noso sitio web [URL do sitio web] ou utilizas os nosos servizos de deseño web, desenvolvemento e servizos dixitais.</p>
+<p>Aos efectos do Regulamento Xeral de Protección de Datos do Reino Unido (UK GDPR) e da Lei de Protección de Datos de 2018, o responsable do tratamento é Bolboreta, con domicilio en [Dirección da empresa].</p>
 
 <h2>1. Información que recollemos</h2>
 <p>Podemos recoller e tratar os seguintes tipos de datos persoais:</p>
@@ -166,7 +166,7 @@ return [
 
 <h2>10. Contacto</h2>
 <p>Se tes algunha pregunta sobre esta Política de privacidade ou sobre como tratamos os teus datos, ponte en contacto con:</p>
-<p>[Nome da axencia]<br>Correo electrónico: [Correo electrónico]<br>Dirección: [Dirección da empresa]</p>
+<p>Bolboreta<br>Correo electrónico: [Correo electrónico]<br>Dirección: [Dirección da empresa]</p>
 HTML,
     'page.cookies.header' => '<span class="galego">Cookies</span>.',
     'page.cookies.intro' => 'Falemos de cookies, ainda que preferimos a empanada.',

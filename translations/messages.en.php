@@ -109,9 +109,9 @@ return [
     'page.privacy_policy.title' => 'Privacy policy',
     'page.privacy_policy.header' => '<span class="galego">Privacy</span> policy.',
     'page.privacy_policy.body' => <<<'HTML'
-<p>Last updated: [Date]</p>
-<p>At [Agency Name] ("we", "us" or "our"), we are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, store and protect your personal data when you visit our website [Website URL] or use our web design, development and digital services.</p>
-<p>For the purposes of the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, the data controller is [Agency Name], located at [Business Address].</p>
+<p>Last updated: Decembro 2026</p>
+<p>At Bolboreta ("we", "us" or "our"), we are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, store and protect your personal data when you visit our website [Website URL] or use our web design, development and digital services.</p>
+<p>For the purposes of the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, the data controller is Bolboreta, located at [Business Address].</p>
 
 <h2>1. Information we collect</h2>
 <p>We may collect and process the following types of personal data:</p>
@@ -182,7 +182,7 @@ return [
 
 <h2>10. Contact us</h2>
 <p>If you have any questions about this Privacy Policy or how we handle your data, please contact:</p>
-<p>[Agency Name]<br>Email: [Email Address]<br>Address: [Business Address]</p>
+<p>Bolboreta<br>Email: [Email Address]<br>Address: [Business Address]</p>
 HTML,
 
     'page.cookies.header' => '<span class="galego">Cookies</span>.',
