@@ -3,25 +3,24 @@
         <nav role="navigation">
             <h3>Privacy</h3>
             <ul role="menu">
-            <li><a href="{{ path('page_cookies') }}" role="menuitem">Cookies</a></li>
-            <li><a href="{{ path('page_license') }}" role="menuitem">License</a></li>
-            <li><a href="/en/privacy-policy" role="menuitem">Privacy Policy</a></li>
-            <li><a href="/en/terms-and-conditions" role="menuitem">Terms & Conditions</a></li>
+            <li><a href="{{ path('page_cookies') }}" role="menuitem">{{ 'navigation.footer.cookies'|trans }}</a></li>
+            <li><a href="{{ path('page_license') }}" role="menuitem">{{ 'navigation.footer.license'|trans }}</a></li>
+            <li><a href="{{ path('page_privacy_policy') }}" role="menuitem">{{ 'navigation.footer.privacy_policy'|trans }}</a></li>
+            <li><a href="{{ path('page_terms') }}" role="menuitem">{{ 'navigation.footer.terms'|trans }}</a></li>
             </ul>
         </nav>
         <nav role="navigation">
             <h3>Services</h3>
             <ul role="menu">
-            <li><a href="/en/apps" role="menuitem">App Design</a></li>
-            <li><a href="/en/graphics" role="menuitem">Graphic Design</a></li>
-            <li><a href="/en/webs" role="menuitem">Web Design</a></li>
+            <li><a href="{{ path('page_apps') }}" role="menuitem">{{ 'navigation.footer.apps'|trans }}</a></li>
+            <li><a href="{{ path('page_websites') }}" role="menuitem">{{ 'navigation.footer.websites'|trans }}</a></li>
             </ul>
         </nav>
         <nav role="navigation">
             <h3>Get to Know Us</h3>
             <ul role="menu">
-            <li><a href="/en/articles" role="menuitem">Articles</a></li>
-            <li><a href="{{ path('page_contact_us') }}" role="menuitem">Contact</a></li>
+            <li><a href="/en/articles" role="menuitem">{{ 'navigation.footer.articles'|trans }}</a></li>
+            <li><a href="{{ path('page_contact_us') }}" role="menuitem">{{ 'navigation.footer.contact_us'|trans }}</a></li>
             </ul>
         </nav>
         </div>

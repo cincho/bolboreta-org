@@ -40,13 +40,13 @@ class PageController extends AbstractController
     }
 
     #[Route([
-        'en' => '/cookies',
-        'es' => '/cookies',
-        'gl' => '/cookies',
-    ], name: 'page_cookies')]
-    public function cookies(): Response
+        'en' => '/apps',
+        'es' => '/aplicaciones',
+        'gl' => '/aplicacions',
+    ], name: 'page_apps')]
+    public function apps(): Response
     {
-        return $this->render('page/cookies.html.twig');
+        return $this->render('page/apps.html.twig');
     }
 
     #[Route([
@@ -60,6 +60,16 @@ class PageController extends AbstractController
     }
 
     #[Route([
+        'en' => '/cookies',
+        'es' => '/cookies',
+        'gl' => '/cookies',
+    ], name: 'page_cookies')]
+    public function cookies(): Response
+    {
+        return $this->render('page/cookies.html.twig');
+    }
+
+    #[Route([
         'en' => '/license',
         'es' => '/licencia',
         'gl' => '/licenza',
@@ -67,5 +77,35 @@ class PageController extends AbstractController
     public function license(): Response
     {
         return $this->render('page/license.html.twig');
+    }
+
+    #[Route([
+        'en' => '/privacy-policy',
+        'es' => '/politica-de-privacidad',
+        'gl' => '/politica-de-privacidade',
+    ], name: 'page_privacy_policy')]
+    public function privacyPolicy(): Response
+    {
+        return $this->render('page/privacy_policy.html.twig');
+    }
+
+    #[Route([
+        'en' => '/terms-and-conditions',
+        'es' => '/terminos-y-condiciones',
+        'gl' => '/terminos-e-condicions',
+    ], name: 'page_terms')]
+    public function terms(): Response
+    {
+        return $this->render('page/terms.html.twig');
+    }
+
+    #[Route([
+        'en' => '/websites',
+        'es' => '/paginas-web',
+        'gl' => '/paxinas-web',
+    ], name: 'page_websites')]
+    public function websites(): Response
+    {
+        return $this->render('page/websites.html.twig');
     }
 }
