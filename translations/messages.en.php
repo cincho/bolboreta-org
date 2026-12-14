@@ -15,6 +15,7 @@ return [
     'navigation.footer.about_us' => 'The agency',
     'navigation.footer.websites' => 'Websites',
     'navigation.footer.articles' => 'Articles',
+    'navigation.footer.community' => 'Community',
     'navigation.footer.cookies' => 'Cookies',
     'navigation.footer.apps' => 'Apps',
     'navigation.footer.ai' => 'AI',
@@ -55,7 +56,7 @@ return [
 
     'page.about_us.community.title' => 'Community and giving back',
     'page.about_us.community.lead' => 'Good code should leave things better than it found them.',
-    'page.about_us.community.body' => 'Back home in Galicia, there\'s an old tradition of axuda mutua: neighbours showing up to lend a hand simply because that\'s what community means. Every year, we design, build and host one complete website free of charge for a grassroots charity, local Leeds community group or cultural non-profit.',
+    'page.about_us.community.body' => 'Back home in Galicia, there\'s an old tradition of axuda mutua: neighbours showing up to lend a hand simply because that\'s what community means. Every year, we design, build and host two complete projects free of charge for a grassroots charity, a local community group or a cultural non-profit. Both places are open this year.',
 
     'page.about_us.contact.title' => 'Contact',
     'page.about_us.contact.lead' => 'Say hola. Let\'s build something worth your name.',
@@ -98,6 +99,17 @@ return [
     'page.apps.api.title' => 'API development',
     'page.apps.api.body' => 'We design and build APIs, connect third-party services and automate the boring parts, so data moves between systems without copying and pasting. Documented, secure and ready to grow with you.',
     'page.apps.cta' => 'Let\'s talk',
+
+    'page.community.title' => 'Community',
+    'page.community.header' => 'Giving back with <span class="galego">sentidiño</span>.',
+    'page.community.intro' => 'Galician people work hard and take pride in a job well done. That is where our sentidiño comes from, and why we give two projects a year to groups that do good work. Both places are open this year.',
+    'page.community.why.title' => 'Hard work, shared',
+    'page.community.why.body' => 'Back home in Galicia, people work hard, take pride in what they do and help a neighbour without making a fuss about it. We call that axuda mutua. It is how we were raised, and it is why our work does not stop at the invoice.',
+    'page.community.projects.title' => 'Two free projects every year',
+    'page.community.projects.body' => 'We design, build and host two complete projects free of charge for a grassroots charity, a local community group or a cultural non-profit. Both places are open this year. Not every organisation has the budget for a website or an app, and a small group deserves the same care as a paying client.',
+    'page.community.apply.title' => 'How to ask',
+    'page.community.apply.body' => 'Tell us who you are, what you do and what would make your work easier. We read every message and choose the two projects where our skills can make the biggest difference. No long forms, no pitch deck, no parvadas.',
+    'page.community.cta' => 'Get in touch',
 
     'page.webs.title' => 'Websites',
     'page.webs.header' => 'Websites built to <span class="galego">last</span>.',

@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ 'page.community.title'|trans }} | {{ parent() }}{% endblock %}
+{% block header %}{{ 'page.community.header'|trans|raw }}{% endblock %}
+{% block intro %}{{ 'page.community.intro'|trans }}{% endblock %}
+
+{% block body %}
+<div class="services">
+    <div class="container">
+        <div class="section">
+            <h3>{{ 'page.community.why.title'|trans }}</h3>
+            <p>{{ 'page.community.why.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.community.projects.title'|trans }}</h3>
+            <p>{{ 'page.community.projects.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.community.apply.title'|trans }}</h3>
+            <p>{{ 'page.community.apply.body'|trans }}</p>
+            <div class="link"><a href="{{ path('page_contact_us') }}">{{ 'page.community.cta'|trans }}</a></div>
+        </div>
+    </div>
+</div>
+{% endblock %}

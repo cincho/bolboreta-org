@@ -53,6 +53,7 @@ Each locale has a path prefix: `/en`, `/es` and `/gl`. `/` redirects to the lang
 | About us | `/en/about-us` | `/es/sobre-nosotros` | `/gl/sobre-nos` |
 | AI | `/en/artificial-intelligence` | `/es/inteligencia-artificial` | `/gl/intelixencia-artificial` |
 | Apps | `/en/apps` | `/es/aplicaciones` | `/gl/aplicacions` |
+| Community | `/en/community` | `/es/comunidad` | `/gl/comunidade` |
 | Websites | `/en/websites` | `/es/paginas-web` | `/gl/paxinas-web` |
 | Contact | `/en/contact-us` | `/es/contactanos` | `/gl/contactanos` |
 | Cookies | `/en/cookies` | `/es/cookies` | `/gl/cookies` |
@@ -107,7 +108,7 @@ translations/    messages in English, Spanish and Galician
 
 ## CI and deploy
 
-`.github/workflows/ci.yaml` runs PHPUnit on every push to `master` and `develop`, and on tags. A tag also deploys: the job connects to the production host over SSH, fetches and checks out the tag, then runs `bin/deploy` from that checkout. Changes to the script take effect when they are part of the tag. The script runs `composer install --no-dev --optimize-autoloader`, `npm ci` and `npm run build`. The production assets come from `public/build`, which is not committed.
+`.github/workflows/ci.yaml` runs PHPUnit on every push to `master` and `develop`, and on tags. A tag also deploys: the job connects to the production host over SSH, fetches and checks out the tag, then runs `bin/deploy` from that checkout. Changes to the script take effect when they are part of the tag. The script runs `composer install --no-dev --optimize-autoloader`, `npm ci` and `npm run build`. An SSH command does not load the user's shell profiles, so the script also looks for `npm` in a login shell and an interactive shell. Node.js must be installed on the server. The production assets come from `public/build`, which is not committed.
 
 ## Conventions
 

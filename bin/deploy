@@ -4,3 +4,5 @@ set -euo pipefail
 composer install --no-interaction --prefer-dist --no-dev --optimize-autoloader
 npm ci
 npm run build
+rm -r node_modules
+php bin/console cache:clear --env=prod

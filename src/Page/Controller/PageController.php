@@ -60,6 +60,16 @@ class PageController extends AbstractController
     }
 
     #[Route([
+        'en' => '/community',
+        'es' => '/comunidad',
+        'gl' => '/comunidade',
+    ], name: 'page_community')]
+    public function community(): Response
+    {
+        return $this->render('page/community.html.twig');
+    }
+
+    #[Route([
         'en' => '/contact-us',
         'es' => '/contactanos',
         'gl' => '/contactanos',
