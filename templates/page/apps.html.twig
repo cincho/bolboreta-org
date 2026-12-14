@@ -2,6 +2,24 @@
 
 {% block title %}{{ 'page.apps.title'|trans }} | {{ parent() }}{% endblock %}
 {% block header %}{{ 'page.apps.header'|trans|raw }}{% endblock %}
+{% block intro %}{{ 'page.apps.intro'|trans }}{% endblock %}
 
 {% block body %}
+<div class="services">
+    <div class="container">
+        <div class="section">
+            <h3>{{ 'page.apps.crm.title'|trans }}</h3>
+            <p>{{ 'page.apps.crm.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.apps.custom.title'|trans }}</h3>
+            <p>{{ 'page.apps.custom.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.apps.api.title'|trans }}</h3>
+            <p>{{ 'page.apps.api.body'|trans }}</p>
+            <div class="link"><a href="{{ path('page_contact_us') }}">{{ 'page.apps.cta'|trans }}</a></div>
+        </div>
+    </div>
+</div>
 {% endblock %}

@@ -23,6 +23,15 @@ a {
 	}
 }
 
+main.container {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+
+    section + section {
+        margin-top: 4rem;
+    }
+}
+
 section.content {
     margin: 0 auto;
     max-width: $container-width;

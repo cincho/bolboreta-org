@@ -2,6 +2,24 @@
 
 {% block title %}{{ 'page.webs.title'|trans }} | {{ parent() }}{% endblock %}
 {% block header %}{{ 'page.webs.header'|trans|raw }}{% endblock %}
+{% block intro %}{{ 'page.webs.intro'|trans }}{% endblock %}
 
 {% block body %}
+<div class="services">
+    <div class="container">
+        <div class="section">
+            <h3>{{ 'page.webs.tweaks.title'|trans }}</h3>
+            <p>{{ 'page.webs.tweaks.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.webs.build.title'|trans }}</h3>
+            <p>{{ 'page.webs.build.body'|trans }}</p>
+        </div>
+        <div class="section">
+            <h3>{{ 'page.webs.care.title'|trans }}</h3>
+            <p>{{ 'page.webs.care.body'|trans }}</p>
+            <div class="link"><a href="{{ path('page_contact_us') }}">{{ 'page.webs.cta'|trans }}</a></div>
+        </div>
+    </div>
+</div>
 {% endblock %}

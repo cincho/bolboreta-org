@@ -1,9 +1,11 @@
 {% extends 'base.html.twig' %}
 
-{% block header %}{{ 'Lets talk.'|trans|raw }}{% endblock %}
-{% block intro %}How to get in touch with us.{% endblock %}
+{% block title %}{{ 'page.contact_us.title'|trans }} | {{ parent() }}{% endblock %}
+{% block header %}{{ 'page.contact_us.header'|trans }}{% endblock %}
+{% block intro %}{{ 'page.contact_us.intro'|trans }}{% endblock %}
+
 {% block body %}
-<main id="main">
-    <p>You can get in touch with us on <a href="mailto:hello@bolboreta.org">hello@bolboreta.org</a></p>
+<main id="main" class="container">
+    <p>{{ 'page.contact_us.body'|trans }} <a href="mailto:{{ company_email }}">{{ company_email }}</a></p>
 </main>
 {% endblock %}

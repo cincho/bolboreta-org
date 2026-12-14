@@ -2,162 +2,51 @@
 
 {% block title %}{{ 'page.about_us.title'|trans }} | {{ parent() }}{% endblock %}
 {% block header %}{{ 'page.about_us.header'|trans|raw }}{% endblock %}
-{% block intro %}Named after the Galician word for butterfly, Bolboreta helps ambitious businesses transform clunky workflows and outdated sites into sleek, modern web experiences. From custom software to conversion-ready websites, we build what's next.{% endblock %}
+{% block intro %}{{ 'page.about_us.intro'|trans }}{% endblock %}
 
 {% block body %}
-<div data-app></div>
+<main id="main" class="container">
+    <section>
+        <h2>{{ 'page.about_us.why.title'|trans }}</h2>
+        <p><strong>{{ 'page.about_us.why.lead'|trans }}</strong></p>
+        <p>{{ 'page.about_us.why.body_1'|trans }}</p>
+        <p>{{ 'page.about_us.why.body_2'|trans }}</p>
+        <p>{{ 'page.about_us.why.body_3'|trans }}</p>
+        <ul>
+            <li>{{ 'page.about_us.why.point_1'|trans }}</li>
+            <li>{{ 'page.about_us.why.point_2'|trans }}</li>
+            <li>{{ 'page.about_us.why.point_3'|trans }}</li>
+        </ul>
+        <p>{{ 'page.about_us.why.closing'|trans }}</p>
+    </section>
 
+    <section>
+        <h2>{{ 'page.about_us.build.title'|trans }}</h2>
+        <p><strong>{{ 'page.about_us.build.lead'|trans }}</strong></p>
+        <p>{{ 'page.about_us.build.body'|trans }}</p>
+        <ul>
+            <li>{{ 'page.about_us.build.point_1'|trans }}</li>
+            <li>{{ 'page.about_us.build.point_2'|trans }}</li>
+            <li>{{ 'page.about_us.build.point_3'|trans }}</li>
+        </ul>
+        <p>{{ 'page.about_us.build.offer'|trans }}</p>
+    </section>
 
-<main class="container">
+    <section>
+        <h2>{{ 'page.about_us.community.title'|trans }}</h2>
+        <p><strong>{{ 'page.about_us.community.lead'|trans }}</strong></p>
+        <p>{{ 'page.about_us.community.body'|trans }}</p>
+    </section>
 
-<p>Why Bolboreta? Because when you carry home with you, you build things to last.</p>
-
-<p>Most agencies treat projects like tickets on a conveyor belt. They drown you in buzzwords, throw together something flashy that breaks six months later, and move on. We couldn’t work like that even if we tried.</p>
-Bolboreta is built by Galicians—people from Spain’s green, rain-washed Atlantic corner. When you grow up there, or look back at it from afar, you carry a specific kind of nostalgia we call morriña—a deep longing for misty mornings, ancient stone walls built to stand for centuries, long family lunches where nobody rushes, and people whose word actually means something.
-Alongside that memory comes sentidiño: practical wisdom, humility, and fierce pride in doing things properly.
-Bringing a piece of Galicia into our work means we don’t treat software like disposable plastic. We build like the old stonemasons and shipwrights back home—with patience, honesty, and heart:
-• We care about the soul and the structure. Pretty design means nothing if your site feels clunky, slow, or fragile underneath.
-• Zero parvadas (nonsense). We talk like human beings, protect your budget like it’s our own, and tell you the truth even when it’s easier to nod and bill you.
-• Built to outlive trends. Whether it’s a website or custom software, we pour real care into every detail so it still feels solid years from now.
-We named the studio after the Galician word for butterfly as a tribute to where we’re from—and because nothing beats watching a good business finally take flight.
+    <section>
+        <h2>{{ 'page.about_us.contact.title'|trans }}</h2>
+        <p><strong>{{ 'page.about_us.contact.lead'|trans }}</strong></p>
+        <p>{{ 'page.about_us.contact.body'|trans }}</p>
+        <p>
+            <a href="{{ path('page_contact_us') }}">{{ 'page.about_us.contact.call'|trans }}</a>
+            &middot;
+            <a href="mailto:{{ company_email }}">{{ 'page.about_us.contact.message'|trans }}</a>
+        </p>
+    </section>
 </main>
-
-Hero
-
-
-Websites and software with sentidiño (and a bit of wings).
-
-Named after the Galician word for butterfly, Bolboreta rescues businesses from slow sites, spreadsheet chaos, and generic templates. Sharp design, clean engineering, and zero parvadas (nonsense).
-[Say Hola]  [See What We Build]
-
-Why Bolboreta?
-
-
-Because when you carry home with you, you build things to last.
-
-Bolboreta is built by Galicians—people from Spain’s green, rain-washed Atlantic corner. When you grow up there, or look back at it from afar, you carry a specific kind of nostalgia we call morriña—a deep longing for misty mornings, ancient stone walls built to stand for centuries, long family lunches where nobody rushes, and people whose word actually means something.
-Alongside that memory comes sentidiño: practical wisdom, humility, and fierce pride in doing things properly.
-We build like the old stonemasons and shipwrights back home—with patience, honesty, and heart:
-• We care about the soul and the structure. Pretty design means nothing if your site feels clunky, slow, or fragile underneath.
-• Zero parvadas. We talk like human beings, protect your budget like it’s our own, and tell you the truth straight from day one.
-• Built to outlive trends. Whether it’s a website or custom software, we pour real care into every detail so it still feels solid years from now.
-
-What We Build (And How We Work)
-
-
-Clear scope. Honest pricing. Zero parvadas.
-
-At Bolboreta, we focus on two things and do them properly: custom web apps and websites we look after for you from day one.
-• Custom Web Applications: Bespoke web apps, client portals, booking engines, and internal tools tailored around how your team actually works—with fixed-scope quotes up front.
-• Managed Websites (Design, Build & Ongoing Care): Custom design, high-speed build, hosting, security, backups, and regular updates—all handled directly by us. Need a price changed or a new page added? Just message us and we take care of it.
-• Practical AI Integrations: Everyone is slapping "AI-Powered" onto a toaster and charging triple for a glorified chat bubble nobody asked for. We bring real software engineering experience to integrate AI only where it genuinely saves your team hours—like smart document search, data extraction, and workflow automation. And if a simple rule solves it faster and cheaper, we’ll tell you straight.
-Founding Partner Offer (2 Spots Open): Reduced launch rates for our first two clients in exchange for honest feedback and permission to feature your project in our portfolio.
-
-Community & Giving Back
-
-
-Good code should leave things better than it found them.
-
-Back home in Galicia, there’s an old tradition of axuda mutua—neighbors showing up to lend a hand simply because that’s what community means. Every year, we design, build, and host one complete website free of charge for a grassroots charity, local Leeds community group, or cultural non-profit.
-
-Contact
-
-
-Say hola. Let’s build something worth your name.
-
-Got a clunky website that needs a proper glow-up, a spreadsheet running your business on pure hope, or an idea for a custom web app? Tell us what you’re working on. You’ll hear back within one working day directly from the builders.
-[Book a 15-Minute Intro Call]  [Send a Message]
-
-
-Hero (Portada)
-
-
-Webs e software con sentidiño (e un chisco de ás).
-
-Chamámosnos Bolboreta na honra á nosa terra, e rescatamos proxectos de webs lentas, caos de follas de cálculo e modelos aburridos. Deseño afiado, enxeñaría limpa e cero parvadas.
-[Di Ola]  [Ver o que Facemos]
-
-Por que Bolboreta?
-
-
-Porque cando levas a casa contigo, constrúes cousas para durar.
-
-Bolboreta está feita por galegos—xente criada na beira verde e chuviosa do Atlántico. Cando medras alí, ou a lembras dende lonxe, levas contigo esa nostalgia que chamamos morriña: o recordo das mañás de néboa, os muros de pedra feitos para durar séculos, os xantares sen présa e a xente que cumpre a súa palabra.
-Xunto con esa memoria vén o sentidiño: sabedoría práctica, humildade e orgullo por facer as cousas ben á primeira.
-Construímos coma os canteiros e carpinteiros de ribeira da casa—con paciencia, honestidade e corazón:
-• Coidamos a alma e a estrutura. Un deseño bonito non serve de nada se a web carga lenta ou falla no móbil.
-• Cero parvadas. Falamos claro, coidamos o teu orzamento coma se fose noso e dicímosche a verdade dende o primeiro día.
-• Feito para durar. Tanto se é unha web coma software á medida, poñemos agarimo en cada detalle para que siga funcionando ben anos despois.
-
-O que Construímos
-
-
-Orzamento claro. Cero parvadas.
-
-En Bolboreta centrámonos en facer dúas cousas ben feitas: aplicacións web á medida e páxinas web xestionadas por nós dende o primeiro día.
-• Aplicacións Web á Medida: Portais de clientes, sistemas de reservas, ferramentas internas e MVPs deseñados arredor do teu negocio, con orzamento pechado dende o inicio.
-• Webs Xestionadas (Deseño, Desenvolvemento e Mantemento): Deseño á medida, velocidade, aloxamento, seguridade e actualizacións continuas—todo xestionado directamente por nós. ¿Necesitas cambiar un prezo ou engadir unha páxina? Mándanos unha mensaxe e listo.
-• Integracións de IA con Sentidiño: Hoxe en día todo o mundo lle pon a etiqueta de "con IA" ata a unha torradora para cobrar o triplo por un chat xenérico que ninguén pediu. Nós achegamos experiencia real en enxeñaría de software para integrar IA só onde che aforre horas de verdade—busca en documentos, extracción de datos ou automatización de tarefas. E se unha regra sinxela o resolve máis rápido e barato, dicímoscho claro.
-Oferta Socio Fundador (2 prazas dispoñibles): Tarifa reducida de lanzamento para os nosos primeiros clientes a cambio dunha opinión sincera e permiso para amosar o proxecto no noso portafolio.
-
-Compromiso Social
-
-
-O bo código debe deixar as cousas mellor do que as atopou.
-
-Na Galiza temos a tradición da axuda mutua: botar unha man ao veciño porque así se fai comunidade. Por iso cada ano deseñamos, desenvolvemos e aloxamos unha web completa de balde para unha asociación local, proxecto cultural ou pequena ONG.
-
-Contacto
-
-
-Di ola. Fagamos algo do que sentir orgullo.
-
-Tes unha web anticuada que pide un cambio, un Excel aguantando o negocio de milagre ou unha idea para unha app web? Cóntanos o que tes en mente. Responderémosche en menos de 24 horas laborables directamente dende o equipo que constrúe o proxecto.
-[Reservar unha charla de 15 min]  [Enviar Mensaxe]
-
-Hero (Portada)
-
-
-Webs y software con sentidiño (y un poco de alas).
-
-Nos llamamos Bolboreta (mariposa en gallego) y rescatamos negocios de webs lentas, caos de hojas de cálculo y plantillas aburridas. Diseño cuidado, ingeniería limpia y cero parvadas (tonterías).
-[Di Hola]  [Ver lo que Hacemos]
-
-¿Por qué Bolboreta?
-
-
-Porque cuando llevas tu tierra contigo, construyes cosas para durar.
-
-Bolboreta está creada por gallegos—gente criada en la costa verde y lluviosa del Atlántico. Cuando creces allí, o la recuerdas desde lejos, llevas contigo esa nostalgia que llamamos morriña: las mañanas de niebla, los muros de piedra levantados para durar siglos, las sobremesas sin prisa y la gente cuya palabra vale de verdad.
-Junto a ese recuerdo llega el sentidiño: sentido común con alma, humildad y orgullo por hacer las cosas bien desde el principio.
-Construimos como los antiguos canteros y carpinteros de ribera de nuestra tierra—con paciencia, honestidad y corazón:
-• Cuidamos el fondo y la forma. Un diseño bonito no sirve de nada si tu web tarda en cargar o falla en el móvil.
-• Cero parvadas. Hablamos claro, cuidamos tu presupuesto como si fuera nuestro y te decimos la verdad desde el primer día.
-• Hecho para durar. Ya sea una web o software a medida, ponemos mimo en cada detalle para que siga funcionando sólido años después.
-
-Lo que Construimos
-
-
-Alcance claro. Precios honestos. Cero parvadas.
-
-En Bolboreta nos centramos en hacer bien dos cosas: aplicaciones web a medida y páginas web mantenidas íntegramente por nosotros desde el primer día.
-• Aplicaciones Web a Medida: Portales de clientes, motores de reservas, herramientas internas y MVPs diseñados alrededor de tu forma de trabajar, con presupuesto cerrado desde el inicio.
-• Webs Mantenidas (Diseño, Desarrollo y Cuidado Continuo): Diseño a medida, máxima velocidad, alojamiento, seguridad y actualizaciones incluidas—todo gestionado directamente por nosotros. ¿Necesitas cambiar un precio o añadir una sección? Nos escribes y nos encargamos al momento.
-• Integraciones de IA con Sentidiño: Hoy en día todo el mundo le planta la etiqueta de "con IA" hasta a una tostadora para cobrar el triple por un chat genérico que nadie ha pedido. Nosotros aportamos experiencia real en ingeniería de software para integrar IA solo donde te ahorre horas de verdad—búsqueda inteligente en documentos, extracción de datos y automatización de procesos. Y si una regla sencilla lo resuelve más rápido y barato, te lo diremos de frente.
-Oferta Socio Fundador (2 plazas disponibles): Tarifa especial de lanzamiento para nuestros primeros clientes a cambio de una reseña honesta y permiso para mostrar el proyecto en nuestro portafolio.
-
-Compromiso Social
-
-
-El buen código debe dejar las cosas mejor de lo que las encontró.
-
-En Galicia existe la tradición de la axuda mutua: echar una mano al vecino porque así se construye comunidad. Por eso cada año diseñamos, desarrollamos y alojamos una web completa gratis para una asociación local, proyecto cultural o pequeña ONG.
-
-Contacto
-
-
-Di hola. Construyamos algo de lo que sentir orgullo.
-
-¿Tienes una web lenta que pide a gritos renovarse, un Excel sosteniendo tu empresa de milagro o una idea para una aplicación web? Cuéntanos qué tienes en mente. Te responderemos en menos de 24 horas laborables directamente desde el equipo que construye tu proyecto.
-[Reservar una charla de 15 min]  [Enviar Mensaje]
 {% endblock %}

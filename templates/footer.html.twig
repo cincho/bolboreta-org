@@ -1,7 +1,7 @@
 <footer id="footer">
     <div class="menus">
         <nav role="navigation">
-            <h3>Privacy</h3>
+            <h3>{{ 'footer.privacy.title'|trans }}</h3>
             <ul role="menu">
             <li><a href="{{ path('page_cookies') }}" role="menuitem">{{ 'navigation.footer.cookies'|trans }}</a></li>
             <li><a href="{{ path('page_license') }}" role="menuitem">{{ 'navigation.footer.license'|trans }}</a></li>
@@ -10,14 +10,14 @@
             </ul>
         </nav>
         <nav role="navigation">
-            <h3>Services</h3>
+            <h3>{{ 'footer.services.title'|trans }}</h3>
             <ul role="menu">
             <li><a href="{{ path('page_apps') }}" role="menuitem">{{ 'navigation.footer.apps'|trans }}</a></li>
             <li><a href="{{ path('page_websites') }}" role="menuitem">{{ 'navigation.footer.websites'|trans }}</a></li>
             </ul>
         </nav>
         <nav role="navigation">
-            <h3>Get to Know Us</h3>
+            <h3>{{ 'footer.about.title'|trans }}</h3>
             <ul role="menu">
             <li><a href="/en/articles" role="menuitem">{{ 'navigation.footer.articles'|trans }}</a></li>
             <li><a href="{{ path('page_contact_us') }}" role="menuitem">{{ 'navigation.footer.contact_us'|trans }}</a></li>
@@ -30,5 +30,5 @@
         </a>
         <a href="mailto:{{ company_email }}">{{ company_email }}</a>
     </div>
-    <div class="copy">Designed, developed and published under <abbr title="Bolboreta Public License">BPL</abbr> license. {{ 'now'|date('Y') }} Bolboreta.</div>
+    <div class="copy">{{ 'footer.copy'|trans({'%year%': 'now'|date('Y')})|raw }}</div>
 </footer>

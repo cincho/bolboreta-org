@@ -4,4 +4,8 @@
 {% block header %}{{ 'page.terms.header'|trans|raw }}{% endblock %}
 
 {% block body %}
+<main id="main" class="container">
+    <p>{{ 'page.terms.body'|trans }}</p>
+    <p><a href="{{ path('page_contact_us') }}">{{ 'navigation.footer.contact_us'|trans }}</a></p>
+</main>
 {% endblock %}
