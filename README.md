@@ -106,7 +106,7 @@ translations/    messages in English, Spanish and Galician
 
 ## CI and deploy
 
-`.github/workflows/ci.yaml` runs PHPUnit on every push to `master` and `develop`, and on tags. A tag also deploys: the job connects to the production host over SSH, pulls `master` and runs `composer install` and `npm run build`. The production assets come from `public/build`, which is not committed.
+`.github/workflows/ci.yaml` runs PHPUnit on every push to `master` and `develop`, and on tags. A tag also deploys: the job connects to the production host over SSH and runs `bin/deploy <tag>`. The script fetches the tag, checks it out and re-runs itself from that checkout, so changes to the script take effect on the same deploy. It then runs `composer install --no-dev --optimize-autoloader`, `npm ci` and `npm run build`. The production assets come from `public/build`, which is not committed.
 
 ## Conventions
 

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+tag="${1:?Usage: bin/deploy <tag>}"
+
+git fetch --tags origin
+
+# Run the copy of this script from the tag. The old copy cannot know about new steps.
+target="$(git rev-parse "refs/tags/${tag}^{commit}")"
+if [ "$(git rev-parse HEAD)" != "$target" ]; then
+    git checkout --force "$target"
+    exec "$0" "$tag"
+fi
+
+composer install --no-interaction --prefer-dist --no-dev --optimize-autoloader
+npm ci
+npm run build
