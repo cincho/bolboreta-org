@@ -47,8 +47,9 @@ jobs:
           SSH_USER: ${{ secrets.PRODUCTION_SSH_USER }}
           SSH_KEY: ${{ secrets.PRODUCTION_SSH_KEY }}
           SSH_HOST: ${{ secrets.PRODUCTION_SSH_HOST }}
+      # Check out the tag first, so the deploy runs the script from that tag.
       - name: Deploy
-        run: ssh production "cd $PRODUCTION_PATH && bin/deploy $TAG"
+        run: ssh production "cd $PRODUCTION_PATH && git fetch --tags origin && git checkout --force refs/tags/$TAG && bin/deploy"
         env:
           PRODUCTION_PATH: ${{ secrets.PRODUCTION_PATH }}
           TAG: ${{ github.ref_name }}
