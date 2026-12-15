@@ -9,13 +9,5 @@ return [
                 'token_id' => 'submit',
             ],
         ],
-        'csrf_protection' => [
-            'stateless_token_ids' => [
-                'submit',
-                // 'authenticate',
-                // 'logout',
-                // 'switch_user',
-            ],
-        ],
     ],
 ];

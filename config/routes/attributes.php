@@ -19,4 +19,14 @@ return Routes::config([
             'gl' => '/gl',
         ],
     ],
+    'client' => [
+        'resource' => '../../src/Crm/Controller',
+        'type' => 'attribute',
+        'trailing_slash_on_root' => false,
+        'prefix' => [
+            'en' => '/en',
+            'es' => '/es',
+            'gl' => '/gl',
+        ],
+    ],
 ]);
