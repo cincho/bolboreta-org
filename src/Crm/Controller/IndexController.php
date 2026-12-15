@@ -16,7 +16,7 @@ class IndexController extends AbstractController
         'es' => '/cliente',
         'gl' => '/cliente',
     ], name: 'crm_index')]
-    #[IsGranted('ROLE_USER')]
+    //#[IsGranted('ROLE_USER')]
     public function index(): Response
     {
         return $this->render('crm/index.html.twig');

@@ -1,5 +1,5 @@
 const App = () => {
-    return <></>;
+    return <>a</>;
 };
 
 export default App;
