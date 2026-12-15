@@ -13,11 +13,19 @@
 	    background-color: var(--light-blue);
 	    padding: 0.5rem 3rem;
 
-		ul li a {
-		    color: var(--blue);
-			font-size: 1.2rem;
-			font-weight: 100;
-			padding: 0 0.6rem;
+		ul {
+            display: flex;
+            list-style-type: none;
+            justify-content: flex-end;
+            margin: 0;
+            padding: 0;
+
+    		li a {
+    		    color: var(--blue);
+    			font-size: 1.2rem;
+    			font-weight: 100;
+    			padding: 0 0.6rem;
+    		}
 		}
 	}
 	> div:nth-child(2) {
@@ -26,24 +34,93 @@
 	    padding: 1.5rem 3rem;
 		justify-content: space-between;
 
-		ul li a {
-		    color: #000;
-			font-size: 1.4rem;
-			font-weight: 600;
-            text-transform: uppercase;
-            padding: 0.8rem 1rem;
+		nav {
+		    background-color: #f9f9f9;
+			border-bottom: 1px solid #eee;
+		    display: none;
+			position: fixed;
+			top: 100px;
+			right: 0;
+			left: 0;
+
+    		ul {
+              list-style-type: none;
+              margin: 0;
+              padding: 3rem;
+
+              li a {
+    		    color: #000;
+                display: inline-block;
+    			font-size: 1.4rem;
+    			font-weight: 600;
+                text-transform: uppercase;
+                padding: 0.4rem 0;
+              }
+    		}
 		}
 	}
-    ul {
-        display: flex;
-        list-style-type: none;
-        justify-content: flex-end;
-        margin: 0;
-        padding: 0;
-    }
 
     img {
         height: 4.5rem;
         width: auto;
+    }
+
+    [for="menu-toggler"] {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0;
+        height: 3rem;
+        width: 4.5rem;
+
+        span {
+            background-color: #000;
+            display: block;
+            height: 4px;
+        }
+        &:hover {
+            cursor: pointer;
+
+            span {
+                background-color: var(--blue);
+            }
+        }
+    }
+    #menu-toggler {
+        display: none;
+
+        &:checked + nav {
+            display: block;
+        }
+    }
+}
+
+@media all and (min-width: 768px) {
+    #navigation  {
+        [for="menu-toggler"] {
+            display: none;
+        }
+       	> div:nth-child(2) {
+    		nav {
+                border: inherit;
+                top: inherit;
+                right: inherit;
+                left: inherit;
+                display: block;
+                position: relative;
+
+                ul {
+                    display: flex;
+                    list-style-type: none;
+                    justify-content: flex-end;
+                    margin: 0;
+                    padding: 0;
+
+                    li a {
+                      padding: 0.8rem 1rem;
+                    }
+                }
+            }
+    	}
     }
 }
