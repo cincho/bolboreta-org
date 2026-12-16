@@ -20,6 +20,9 @@ class Account implements UserInterface, PasswordAuthenticatedUserInterface
     #[ORM\Column(length: 255)]
     private ?string $username = null;
 
+    #[ORM\Column(length: 255)]
+    private ?string $password = null;
+
     public function getUserIdentifier(): string
     {
         return 'username';
@@ -40,8 +43,22 @@ class Account implements UserInterface, PasswordAuthenticatedUserInterface
         return $this->username;
     }
 
+    public function setUsername(string $username): self
+    {
+        $this->username = $username;
+
+        return $this;
+    }
+
     public function getPassword(): ?string
     {
-        return 'demo';
+        return $this->password;
+    }
+
+    public function setPassword(string $password): self
+    {
+        $this->password = $password;
+
+        return $this;
     }
 }

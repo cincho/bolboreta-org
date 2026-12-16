@@ -2,6 +2,7 @@
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use App\Account\Entity\Account;
 use Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface;
 
 return App::config([
@@ -11,8 +12,11 @@ return App::config([
         ],
 
         'providers' => [
-            'users_in_memory' => [
-                'memory' => null,
+            'account_provider' => [
+                'entity' => [
+                    'class' => Account::class,
+                    'property' => 'username',
+                ],
             ],
         ],
         'firewalls' => [
@@ -22,7 +26,7 @@ return App::config([
             ],
             'clients' => [
                 'lazy' => true,
-                'provider' => 'users_in_memory',
+                'provider' => 'account_provider',
                 'user_checker_on_refresh' => true,
                 'form_login' => [
                     'login_path' => 'crm_login',
