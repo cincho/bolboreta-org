@@ -32,6 +32,9 @@ return App::config([
                     'login_path' => 'crm_login',
                     'check_path' => 'crm_login',
                 ],
+                'logout' => [
+                    'path' => 'crm_logout',
+                ],
             ],
         ],
     ],

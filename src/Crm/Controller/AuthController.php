@@ -10,7 +10,11 @@ use Symfony\Component\Security\Http\Authentication\AuthenticationUtils;
 
 class AuthController extends AbstractController
 {
-    #[Route('/login', name: 'crm_login')]
+    #[Route([
+        'en' => '/login',
+        'es' => '/iniciar-sesion',
+        'gl' => '/iniciar-sesion',
+    ], name: 'crm_login')]
     public function index(AuthenticationUtils $authentication_utils): Response
     {
         $error = $authentication_utils->getLastAuthenticationError();

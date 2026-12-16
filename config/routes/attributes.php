@@ -19,7 +19,7 @@ return Routes::config([
             'gl' => '/gl',
         ],
     ],
-    'client' => [
+    'crm' => [
         'resource' => '../../src/Crm/Controller',
         'type' => 'attribute',
         'trailing_slash_on_root' => false,
@@ -28,5 +28,13 @@ return Routes::config([
             'es' => '/es/cliente',
             'gl' => '/gl/cliente',
         ],
+    ],
+    'crm_logout' => [
+        'path' => [
+            'en' => '/en/client/logout',
+            'es' => '/es/cliente/logout',
+            'gl' => '/gl/cliente/logout',
+        ],
+        'methods' => ['GET'],
     ],
 ]);
