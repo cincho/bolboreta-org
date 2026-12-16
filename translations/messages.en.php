@@ -213,4 +213,8 @@ HTML,
     'page.cookies.header' => '<span class="galego">Cookies</span>.',
     'page.cookies.intro' => 'Let\'s talk about cookies, even though we prefer empanada.',
     'page.cookies.body' => 'This website does not use cookies to work. Cookies are needed for things like registering, tracking your activity or recognising you in the browser session. At bolboreta.org we do not track your activity and we believe you should stay as anonymous as possible, so we do not store any cookies in your browser.',
+
+    'page.crm.title' => 'Clients',
+    'page.crm.header' => '<span class="galego">Clients</span>.',
+    'page.crm.intro' => 'Our platform for you.',
 ];

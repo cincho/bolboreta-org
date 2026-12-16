@@ -197,4 +197,8 @@ HTML,
     'page.cookies.header' => '<span class="galego">Cookies</span>.',
     'page.cookies.intro' => 'Hablemos de cookies, aunque preferimos la empanada.',
     'page.cookies.body' => 'Esta web no utiliza cookies para funcionar. Las cookies son necesarias para cosas como registrarte, rastrear tu actividad o reconocerte en la sesión del navegador. En bolboreta.org no rastreamos tu actividad y creemos que debes permanecer lo más anónimo posible, así que no guardamos ninguna cookie en tu navegador.',
+
+    'page.crm.title' => 'Clientes',
+    'page.crm.header' => '<span class="galego">Clientes</span>.',
+    'page.crm.intro' => 'Nuestro espacio para ti.',
 ];

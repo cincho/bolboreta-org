@@ -24,9 +24,9 @@ return Routes::config([
         'type' => 'attribute',
         'trailing_slash_on_root' => false,
         'prefix' => [
-            'en' => '/en',
-            'es' => '/es',
-            'gl' => '/gl',
+            'en' => '/en/client',
+            'es' => '/es/cliente',
+            'gl' => '/gl/cliente',
         ],
     ],
 ]);

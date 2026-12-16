@@ -24,6 +24,10 @@ return App::config([
                 'lazy' => true,
                 'provider' => 'users_in_memory',
                 'user_checker_on_refresh' => true,
+                'form_login' => [
+                    'login_path' => 'crm_login',
+                    'check_path' => 'crm_login',
+                ],
             ],
         ],
     ],
